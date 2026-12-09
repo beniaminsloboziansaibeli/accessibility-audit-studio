@@ -1,0 +1,23 @@
+{
+  "name": "bfsg-studio/a11y-fixes",
+  "description": "Accessibility fixes for the Shopware 6 storefront (WCAG 2.1 AA / EN 301 549). One block per issue ID; see ../ISSUES.md.",
+  "type": "shopware-platform-plugin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "BfsgStudio\\A11yFixes\\": "src/"
+    }
+  },
+  "require": {
+    "shopware/core": "~6.7.0",
+    "shopware/storefront": "~6.7.0"
+  },
+  "extra": {
+    "shopware-plugin-class": "BfsgStudio\\A11yFixes\\BfsgA11yFixes",
+    "label": {
+      "de-DE": "BFSG Studio: Barrierefreiheit-Korrekturen",
+      "en-GB": "BFSG Studio: accessibility fixes"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hoodie – variable product (WooCommerce-like)</title>
+  </head>
+  <body>
+    <main>
+      <h1>Hoodie</h1>
+      <!-- Like WooCommerce: the button stays disabled until every attribute is chosen. -->
+      <form class="variations_form cart" method="get" action="">
+        <label for="pa_color">Color</label>
+        <select id="pa_color" name="attribute_pa_color">
+          <option value="">Choose an option</option>
+          <option value="blue">Blue</option>
+          <option value="red">Red</option>
+        </select>
+        <label for="logo">Logo</label>
+        <select id="logo" name="attribute_logo">
+          <option value="">Choose an option</option>
+          <option value="yes">Yes</option>
+        </select>
+        <input type="hidden" name="added" value="1" />
+        <button type="submit" class="single_add_to_cart_button button disabled">Add to cart</button>
+      </form>
+    </main>
+    <script>
+      const form = document.querySelector('form');
+      const button = form.querySelector('button');
+      const update = () =>
+        button.classList.toggle(
+          'disabled',
+          [...form.querySelectorAll('select')].some((s) => s.value === ''),
+        );
+      form.addEventListener('change', update);
+      form.addEventListener('submit', (e) => {
+        if (button.classList.contains('disabled')) e.preventDefault();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  button, .btn { min-width: 44px; min-height: 44px; padding: 8px 16px; font: inherit; }
+  nav a { display: inline-block; padding: 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style><style>
+  .ann { overflow: hidden; height: 40px; line-height: 40px; } .ann-track { display: flex; transform: translateX(-100%); } .ann-track > div { flex: 0 0 100%; }
+  .promo { width: 600px; background: #eee; }
+  .price-box { width: 280px; height: 48px; overflow: hidden; }
+  @media (max-width: 400px) { .price-box { width: 120px; white-space: nowrap; } }
+</style><title>Reflow</title></head><body><main>
+<!-- Rotating bar, currently on slide 2: slide 1 wraps to two lines at 320 px and is cut. -->
+<div class="ann" id="announcement"><div class="ann-track"><div aria-hidden="true">Kostenloser Versand ab 50 € in Deutschland und Österreich</div><div>30 Tage Rückgabe</div></div></div>
+<h1>Angebot</h1>
+<div class="promo" id="promo">Sommerschlussverkauf: alles reduziert</div>
+<div class="price-box" id="price">Jetzt nur 19,99 € statt 39,99 € inkl. MwSt.</div>
+</main></body></html>

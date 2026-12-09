@@ -1,0 +1,55 @@
+/*
+ * woocommerce.css with the deliberate bugs fixed (served with DEMO_FIXED=1 pnpm demo:shop).
+ */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #333;
+  background: #fff;
+}
+header,
+main,
+footer {
+  padding: 1rem 2rem;
+}
+a {
+  color: #96588a;
+}
+.menu {
+  display: flex;
+  gap: 0.25rem;
+  list-style: none;
+  padding: 0;
+}
+/* FIXED: menu links at least 24 x 24 px. */
+.menu a {
+  display: inline-block;
+  min-height: 24px;
+  padding: 0.5rem;
+}
+/* FIXED: a clearly visible focus indicator. */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #1a1a1a;
+  outline-offset: 2px;
+}
+/* FIXED: footer text at 7:1. */
+.site-footer,
+.site-footer a {
+  color: #555;
+}
+button,
+.button {
+  background: #96588a;
+  color: #fff;
+  border: 0;
+  padding: 0.5rem 1rem;
+}
+.screen-reader-text:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}

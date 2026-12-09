@@ -1,0 +1,23 @@
+{
+  "name": "@bfsg/discover",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Platform detection and template page discovery (T02)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "@bfsg/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@bfsg/core": "workspace:*",
+    "node-html-parser": "^9.0.7"
+  }
+}

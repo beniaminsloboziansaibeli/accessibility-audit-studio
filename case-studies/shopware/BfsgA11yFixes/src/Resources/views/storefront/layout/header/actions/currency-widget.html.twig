@@ -1,0 +1,18 @@
+{% sw_extends '@Storefront/storefront/layout/header/actions/currency-widget.html.twig' %}
+
+{# SW-01 · WCAG 2.5.3 Label in Name · The button shows "€ Euro" but was named
+   "Währung ändern (Euro ist die aktuelle Währung)": speech input users saying "Euro" may not
+   reach it. The accessible name now starts with the visible text: "Euro – Währung ändern". #}
+{% block layout_header_actions_currency_widget_dropdown_toggle %}
+    <button class="btn dropdown-toggle top-bar-nav-btn"
+            type="button"
+            id="currenciesDropdown-{{ position }}"
+            data-bs-toggle="dropdown"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-label="{{ context.currency.translated.name }} – {{ 'bfsgA11y.currencyChange'|trans|striptags }}">
+        {% block layout_header_actions_currency_widget_dropdown_toggle_name %}
+            {{ parent() }}
+        {% endblock %}
+    </button>
+{% endblock %}

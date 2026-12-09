@@ -1,0 +1,25 @@
+{
+  "name": "@bfsg/manual",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Manual check list and result import (T07)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "@bfsg/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@bfsg/core": "workspace:*"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

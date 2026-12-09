@@ -1,0 +1,67 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Test Shop (WooCommerce)",
+        "permalink_structure": "/%postname%/"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "woocommerce"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "storefront"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/tmp/import-products.php",
+      "data": {
+        "resource": "bundled",
+        "path": "./import-products.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/tmp/import-products.php';"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "woocommerce_default_country": "DE:DE-BE",
+        "woocommerce_currency": "EUR",
+        "woocommerce_onboarding_profile": {
+          "skipped": true
+        },
+        "woocommerce_coming_soon": "no",
+        "woocommerce_store_pages_only": "no"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; WC_Install::create_pages(); flush_rewrite_rules(); echo 'ok';"
+    }
+  ]
+}

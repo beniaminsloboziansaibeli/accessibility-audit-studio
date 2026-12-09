@@ -1,0 +1,1313 @@
+{
+  "_review": "DE: needs native review. Plain-language descriptions for every axe rule and own check: title, what it is, who is affected (audience keys), how to fix it. Edit freely; keep each text short and free of legal promises.",
+  "audiences": {
+    "screenreader": {
+      "de": "Blinde und sehbehinderte Menschen, die einen Screenreader nutzen",
+      "en": "Blind and visually impaired people using a screen reader"
+    },
+    "keyboard": {
+      "de": "Menschen, die ohne Maus bedienen (Tastatur, Schalter, Sprachsteuerung)",
+      "en": "People who cannot use a mouse (keyboard, switch, voice control)"
+    },
+    "lowvision": {
+      "de": "Menschen mit Sehschwäche und ältere Menschen",
+      "en": "People with low vision and older people"
+    },
+    "colorblind": {
+      "de": "Menschen mit Farbsehschwäche",
+      "en": "People with colour vision deficiency"
+    },
+    "zoom": {
+      "de": "Menschen, die die Ansicht oder den Text vergrößern",
+      "en": "People who zoom in or enlarge text"
+    },
+    "motor": {
+      "de": "Menschen mit eingeschränkter Feinmotorik (z. B. Zittern)",
+      "en": "People with limited fine motor control (e.g. tremor)"
+    },
+    "cognitive": {
+      "de": "Menschen mit kognitiven Einschränkungen oder Konzentrationsschwierigkeiten",
+      "en": "People with cognitive or attention-related disabilities"
+    },
+    "deaf": {
+      "de": "Gehörlose und schwerhörige Menschen",
+      "en": "Deaf and hard-of-hearing people"
+    },
+    "motion": {
+      "de": "Menschen mit Epilepsie, Migräne oder Bewegungsempfindlichkeit",
+      "en": "People with epilepsy, migraine or motion sensitivity"
+    },
+    "voice": {
+      "de": "Menschen, die per Sprachsteuerung bedienen",
+      "en": "People using voice control"
+    },
+    "language": {
+      "de": "Menschen, die sich Texte vorlesen oder übersetzen lassen",
+      "en": "People who use read-aloud or translation tools"
+    },
+    "braille": {
+      "de": "Blinde Menschen mit Braillezeile",
+      "en": "Blind people using a braille display"
+    },
+    "various": {
+      "de": "Menschen mit verschiedenen Einschränkungen",
+      "en": "People with various disabilities"
+    }
+  },
+  "rules": {
+    "area-alt": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Bereich einer Bildkarte ohne Text",
+        "what": "Klickbare Bereiche einer Bildkarte (image map) haben keinen Alternativtext.",
+        "fix": "Jedem <area>-Element ein aussagekräftiges alt-Attribut geben."
+      },
+      "en": {
+        "title": "Image map area without text",
+        "what": "Clickable areas of an image map have no alternative text.",
+        "fix": "Give every <area> element a meaningful alt attribute."
+      }
+    },
+    "aria-allowed-attr": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Unzulässiges ARIA-Attribut",
+        "what": "Ein Element verwendet ARIA-Attribute, die zu seiner Rolle nicht passen. Hilfsmittel können es dann falsch ansagen.",
+        "fix": "Nicht passende aria-*-Attribute entfernen oder die richtige Rolle verwenden."
+      },
+      "en": {
+        "title": "ARIA attribute not allowed",
+        "what": "An element uses ARIA attributes that do not fit its role, so assistive technology may announce it wrongly.",
+        "fix": "Remove the unsuitable aria-* attributes or use the correct role."
+      }
+    },
+    "aria-braille-equivalent": {
+      "audience": [
+        "braille"
+      ],
+      "de": {
+        "title": "Braille-Text ohne normale Entsprechung",
+        "what": "aria-braillelabel oder aria-brailleroledescription wird ohne normalen Text verwendet.",
+        "fix": "Zusätzlich einen normalen zugänglichen Namen bzw. aria-roledescription angeben."
+      },
+      "en": {
+        "title": "Braille text without a plain equivalent",
+        "what": "aria-braillelabel or aria-brailleroledescription is used without a plain text equivalent.",
+        "fix": "Also provide a normal accessible name or aria-roledescription."
+      }
+    },
+    "aria-command-name": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Schaltfläche oder Link ohne Namen (ARIA)",
+        "what": "Ein Element mit der Rolle button, link oder menuitem hat keinen Namen. Screenreader sagen nur „Schaltfläche“.",
+        "fix": "Sichtbaren Text, aria-label oder aria-labelledby ergänzen."
+      },
+      "en": {
+        "title": "Button or link without a name (ARIA)",
+        "what": "An element with role button, link or menuitem has no name. Screen readers only say “button”.",
+        "fix": "Add visible text, aria-label or aria-labelledby."
+      }
+    },
+    "aria-conditional-attr": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "ARIA-Attribut im falschen Zusammenhang",
+        "what": "Ein ARIA-Attribut ist für diese Rolle nur unter bestimmten Bedingungen erlaubt, die hier nicht erfüllt sind.",
+        "fix": "Attribut entfernen oder die Struktur so anpassen, dass es erlaubt ist."
+      },
+      "en": {
+        "title": "ARIA attribute used in the wrong context",
+        "what": "An ARIA attribute is only allowed on this role under conditions that are not met here.",
+        "fix": "Remove the attribute or adjust the structure so it is allowed."
+      }
+    },
+    "aria-deprecated-role": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Veraltete ARIA-Rolle",
+        "what": "Eine ARIA-Rolle ist veraltet und wird von Hilfsmitteln nicht mehr zuverlässig unterstützt.",
+        "fix": "Die veraltete Rolle durch eine aktuelle Rolle oder ein passendes HTML-Element ersetzen."
+      },
+      "en": {
+        "title": "Deprecated ARIA role",
+        "what": "An ARIA role is deprecated and no longer reliably supported by assistive technology.",
+        "fix": "Replace it with a current role or a suitable HTML element."
+      }
+    },
+    "aria-hidden-body": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Ganze Seite für Screenreader versteckt",
+        "what": "Der <body> hat aria-hidden=\"true\". Die ganze Seite ist für Screenreader unsichtbar.",
+        "fix": "aria-hidden vom <body> entfernen."
+      },
+      "en": {
+        "title": "Whole page hidden from screen readers",
+        "what": "The <body> has aria-hidden=\"true\", so the whole page is invisible to screen readers.",
+        "fix": "Remove aria-hidden from <body>."
+      }
+    },
+    "aria-hidden-focus": {
+      "audience": [
+        "screenreader",
+        "keyboard"
+      ],
+      "de": {
+        "title": "Verstecktes Element erhält den Fokus",
+        "what": "Ein für Screenreader verstecktes Element (aria-hidden) enthält bedienbare Elemente. Der Fokus landet auf „nichts“.",
+        "fix": "aria-hidden entfernen oder die enthaltenen Elemente mit tabindex=\"-1\" bzw. inert aus der Tab-Reihenfolge nehmen."
+      },
+      "en": {
+        "title": "Hidden element receives focus",
+        "what": "An element hidden from screen readers (aria-hidden) contains focusable elements, so focus lands on “nothing”.",
+        "fix": "Remove aria-hidden, or take the inner elements out of the tab order with tabindex=\"-1\" or inert."
+      }
+    },
+    "aria-input-field-name": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Eingabefeld ohne Namen (ARIA)",
+        "what": "Ein Feld mit einer ARIA-Eingaberolle (z. B. combobox, searchbox) hat keine Beschriftung.",
+        "fix": "Sichtbare Beschriftung mit aria-labelledby verknüpfen oder aria-label setzen."
+      },
+      "en": {
+        "title": "Input field without a name (ARIA)",
+        "what": "A field with an ARIA input role (e.g. combobox, searchbox) has no label.",
+        "fix": "Link a visible label with aria-labelledby or set aria-label."
+      }
+    },
+    "aria-meter-name": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Messanzeige ohne Namen",
+        "what": "Ein Element mit der Rolle meter hat keinen Namen. Unklar, was gemessen wird.",
+        "fix": "aria-label oder aria-labelledby ergänzen."
+      },
+      "en": {
+        "title": "Meter without a name",
+        "what": "An element with role meter has no name, so it is unclear what is measured.",
+        "fix": "Add aria-label or aria-labelledby."
+      }
+    },
+    "aria-progressbar-name": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Fortschrittsbalken ohne Namen",
+        "what": "Ein Fortschrittsbalken hat keinen Namen. Unklar, wofür er steht.",
+        "fix": "aria-label oder aria-labelledby ergänzen."
+      },
+      "en": {
+        "title": "Progress bar without a name",
+        "what": "A progress bar has no name, so it is unclear what it stands for.",
+        "fix": "Add aria-label or aria-labelledby."
+      }
+    },
+    "aria-prohibited-attr": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Verbotenes ARIA-Attribut",
+        "what": "Ein Element nutzt ein ARIA-Attribut (oft aria-label), das für seine Rolle verboten ist. Es wird meist ignoriert.",
+        "fix": "Attribut entfernen; Text sichtbar machen oder eine passende Rolle verwenden."
+      },
+      "en": {
+        "title": "Prohibited ARIA attribute",
+        "what": "An element uses an ARIA attribute (often aria-label) that is prohibited for its role and usually ignored.",
+        "fix": "Remove the attribute; make the text visible or use a suitable role."
+      }
+    },
+    "aria-required-attr": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Pflicht-Attribut für ARIA-Rolle fehlt",
+        "what": "Eine ARIA-Rolle braucht bestimmte Attribute (z. B. aria-checked bei checkbox), die fehlen.",
+        "fix": "Die fehlenden aria-*-Attribute ergänzen und per Skript aktuell halten."
+      },
+      "en": {
+        "title": "Required ARIA attribute missing",
+        "what": "An ARIA role needs certain attributes (e.g. aria-checked on checkbox) that are missing.",
+        "fix": "Add the missing aria-* attributes and keep them updated by script."
+      }
+    },
+    "aria-required-children": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "ARIA-Liste ohne passende Einträge",
+        "what": "Ein Element (z. B. listbox, menu, tablist) enthält nicht die Einträge, die seine Rolle verlangt.",
+        "fix": "Kinder mit der passenden Rolle verwenden (z. B. option, menuitem, tab) oder die Rolle entfernen."
+      },
+      "en": {
+        "title": "ARIA container without matching items",
+        "what": "An element (e.g. listbox, menu, tablist) does not contain the items its role requires.",
+        "fix": "Use children with the matching role (e.g. option, menuitem, tab) or remove the role."
+      }
+    },
+    "aria-required-parent": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "ARIA-Eintrag ohne passenden Container",
+        "what": "Ein Eintrag (z. B. option, tab, menuitem) steht nicht in dem Container, den seine Rolle verlangt.",
+        "fix": "Den Eintrag in den passenden Container setzen oder die Rolle entfernen."
+      },
+      "en": {
+        "title": "ARIA item without matching container",
+        "what": "An item (e.g. option, tab, menuitem) is not inside the container its role requires.",
+        "fix": "Place the item in the matching container or remove the role."
+      }
+    },
+    "aria-roledescription": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "aria-roledescription ohne passende Rolle",
+        "what": "aria-roledescription steht auf einem Element ohne geeignete Rolle und wird nicht zuverlässig angesagt.",
+        "fix": "Attribut entfernen oder dem Element eine passende Rolle geben."
+      },
+      "en": {
+        "title": "aria-roledescription without a suitable role",
+        "what": "aria-roledescription is used on an element without a suitable role and is not announced reliably.",
+        "fix": "Remove the attribute or give the element a suitable role."
+      }
+    },
+    "aria-roles": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Ungültige ARIA-Rolle",
+        "what": "Ein role-Attribut enthält einen Wert, den es nicht gibt (z. B. Tippfehler).",
+        "fix": "Einen gültigen Rollennamen verwenden oder das Attribut entfernen."
+      },
+      "en": {
+        "title": "Invalid ARIA role",
+        "what": "A role attribute contains a value that does not exist (e.g. a typo).",
+        "fix": "Use a valid role name or remove the attribute."
+      }
+    },
+    "aria-tab-name": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Reiter ohne Namen",
+        "what": "Ein Reiter (role=\"tab\") hat keinen Namen.",
+        "fix": "Sichtbaren Text oder aria-label ergänzen."
+      },
+      "en": {
+        "title": "Tab without a name",
+        "what": "A tab (role=\"tab\") has no name.",
+        "fix": "Add visible text or aria-label."
+      }
+    },
+    "aria-toggle-field-name": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Umschalter ohne Namen",
+        "what": "Ein Umschalter (z. B. checkbox, switch, menuitemradio) hat keine Beschriftung.",
+        "fix": "Sichtbaren Text, aria-label oder aria-labelledby ergänzen."
+      },
+      "en": {
+        "title": "Toggle without a name",
+        "what": "A toggle (e.g. checkbox, switch, menuitemradio) has no label.",
+        "fix": "Add visible text, aria-label or aria-labelledby."
+      }
+    },
+    "aria-tooltip-name": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Tooltip ohne Text",
+        "what": "Ein Tooltip (role=\"tooltip\") hat keinen zugänglichen Text.",
+        "fix": "Text in den Tooltip schreiben oder aria-label setzen."
+      },
+      "en": {
+        "title": "Tooltip without text",
+        "what": "A tooltip (role=\"tooltip\") has no accessible text.",
+        "fix": "Put text into the tooltip or set aria-label."
+      }
+    },
+    "aria-valid-attr-value": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Ungültiger Wert in ARIA-Attribut",
+        "what": "Ein ARIA-Attribut hat einen ungültigen Wert, z. B. eine ID, die es auf der Seite nicht gibt.",
+        "fix": "Den Wert korrigieren (gültige ID, true/false usw.)."
+      },
+      "en": {
+        "title": "Invalid ARIA attribute value",
+        "what": "An ARIA attribute has an invalid value, e.g. an ID that does not exist on the page.",
+        "fix": "Correct the value (a valid ID, true/false, etc.)."
+      }
+    },
+    "aria-valid-attr": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Unbekanntes ARIA-Attribut",
+        "what": "Ein aria-*-Attribut existiert nicht (oft ein Tippfehler) und wird ignoriert.",
+        "fix": "Den Namen korrigieren oder das Attribut entfernen."
+      },
+      "en": {
+        "title": "Unknown ARIA attribute",
+        "what": "An aria-* attribute does not exist (often a typo) and is ignored.",
+        "fix": "Correct the name or remove the attribute."
+      }
+    },
+    "audio-caption": {
+      "audience": [
+        "deaf"
+      ],
+      "de": {
+        "title": "Audio ohne Textfassung",
+        "what": "Eine Audiodatei hat keine Untertitel oder Textfassung.",
+        "fix": "Untertitel (track) oder eine Textfassung direkt daneben bereitstellen."
+      },
+      "en": {
+        "title": "Audio without a text version",
+        "what": "An audio file has no captions or transcript.",
+        "fix": "Provide captions (track) or a transcript next to it."
+      }
+    },
+    "autocomplete-valid": {
+      "audience": [
+        "cognitive",
+        "motor"
+      ],
+      "de": {
+        "title": "Falscher autocomplete-Wert",
+        "what": "Ein Formularfeld hat einen ungültigen autocomplete-Wert. Der Browser kann Name, Adresse usw. nicht automatisch ausfüllen.",
+        "fix": "Gültige Werte verwenden, z. B. given-name, email, postal-code."
+      },
+      "en": {
+        "title": "Wrong autocomplete value",
+        "what": "A form field has an invalid autocomplete value, so the browser cannot fill in name, address, etc.",
+        "fix": "Use valid values such as given-name, email, postal-code."
+      }
+    },
+    "avoid-inline-spacing": {
+      "audience": [
+        "lowvision",
+        "cognitive"
+      ],
+      "de": {
+        "title": "Textabstände fest vorgegeben",
+        "what": "Zeilen-, Wort- oder Buchstabenabstand ist mit !important im style-Attribut festgelegt. Nutzer können ihn nicht anpassen.",
+        "fix": "!important aus den Inline-Stilen entfernen oder die Abstände ins Stylesheet verschieben."
+      },
+      "en": {
+        "title": "Text spacing locked",
+        "what": "Line, word or letter spacing is set with !important in a style attribute, so users cannot adjust it.",
+        "fix": "Remove !important from inline styles or move the spacing into the stylesheet."
+      }
+    },
+    "blink": {
+      "audience": [
+        "motion",
+        "cognitive"
+      ],
+      "de": {
+        "title": "Blinkender Text",
+        "what": "Die Seite verwendet das veraltete <blink>-Element.",
+        "fix": "<blink> entfernen."
+      },
+      "en": {
+        "title": "Blinking text",
+        "what": "The page uses the obsolete <blink> element.",
+        "fix": "Remove <blink>."
+      }
+    },
+    "button-name": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Schaltfläche ohne Namen",
+        "what": "Eine Schaltfläche hat keinen Text, oft nur ein Symbol (z. B. Warenkorb, Schließen). Screenreader sagen nur „Schaltfläche“.",
+        "fix": "Sichtbaren Text oder aria-label ergänzen, z. B. aria-label=\"Warenkorb öffnen\"."
+      },
+      "en": {
+        "title": "Button without a name",
+        "what": "A button has no text, often just an icon (e.g. cart, close). Screen readers only say “button”.",
+        "fix": "Add visible text or aria-label, e.g. aria-label=\"Open cart\"."
+      }
+    },
+    "bypass": {
+      "audience": [
+        "keyboard",
+        "screenreader"
+      ],
+      "de": {
+        "title": "Kein Weg, die Navigation zu überspringen",
+        "what": "Es gibt keinen Sprunglink und keine Überschrift oder Landmarke, um direkt zum Inhalt zu kommen.",
+        "fix": "Einen Link „Zum Inhalt springen“ als erstes Element und ein <main>-Element ergänzen."
+      },
+      "en": {
+        "title": "No way to skip the navigation",
+        "what": "There is no skip link, heading or landmark to jump straight to the content.",
+        "fix": "Add a “Skip to content” link as the first element and a <main> element."
+      }
+    },
+    "color-contrast": {
+      "audience": [
+        "lowvision",
+        "colorblind"
+      ],
+      "de": {
+        "title": "Zu wenig Kontrast",
+        "what": "Text hebt sich zu wenig vom Hintergrund ab. Er ist bei Sehschwäche oder Sonnenlicht schwer lesbar.",
+        "fix": "Text- oder Hintergrundfarbe ändern: Kontrast mindestens 4,5 : 1 (große Schrift 3 : 1)."
+      },
+      "en": {
+        "title": "Not enough contrast",
+        "what": "Text does not stand out enough from its background and is hard to read with low vision or in sunlight.",
+        "fix": "Change the text or background colour: contrast at least 4.5:1 (large text 3:1)."
+      }
+    },
+    "css-orientation-lock": {
+      "audience": [
+        "motor"
+      ],
+      "de": {
+        "title": "Bildschirmausrichtung gesperrt",
+        "what": "Die Seite funktioniert nur im Hoch- oder nur im Querformat.",
+        "fix": "CSS-Regeln entfernen, die die Ausrichtung erzwingen."
+      },
+      "en": {
+        "title": "Screen orientation locked",
+        "what": "The page only works in portrait or only in landscape.",
+        "fix": "Remove CSS rules that force one orientation."
+      }
+    },
+    "definition-list": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Fehlerhafte Definitionsliste",
+        "what": "Eine <dl>-Liste enthält andere Elemente als <dt>/<dd>.",
+        "fix": "Nur <dt>, <dd> (ggf. in <div>) direkt in <dl> verwenden."
+      },
+      "en": {
+        "title": "Malformed definition list",
+        "what": "A <dl> list contains elements other than <dt>/<dd>.",
+        "fix": "Use only <dt> and <dd> (optionally wrapped in <div>) directly inside <dl>."
+      }
+    },
+    "dlitem": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Listeneintrag außerhalb der Definitionsliste",
+        "what": "Ein <dt> oder <dd> steht nicht in einer <dl>.",
+        "fix": "Die Einträge in eine <dl> setzen."
+      },
+      "en": {
+        "title": "Definition item outside its list",
+        "what": "A <dt> or <dd> is not inside a <dl>.",
+        "fix": "Place the items inside a <dl>."
+      }
+    },
+    "document-title": {
+      "audience": [
+        "screenreader",
+        "cognitive"
+      ],
+      "de": {
+        "title": "Seite ohne Titel",
+        "what": "Die Seite hat keinen <title>. Im Browser-Tab und im Screenreader fehlt die Orientierung.",
+        "fix": "Jeder Seite einen eindeutigen Titel geben, z. B. „Produktname – Shopname“."
+      },
+      "en": {
+        "title": "Page without a title",
+        "what": "The page has no <title>, so the browser tab and screen reader give no orientation.",
+        "fix": "Give every page a unique title, e.g. “Product name – Shop name”."
+      }
+    },
+    "duplicate-id-aria": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Doppelte ID bei Beschriftung",
+        "what": "Eine ID, auf die eine Beschriftung verweist, kommt mehrmals vor. Der falsche Text kann angesagt werden.",
+        "fix": "IDs eindeutig machen."
+      },
+      "en": {
+        "title": "Duplicate ID used for labelling",
+        "what": "An ID referenced by a label occurs more than once, so the wrong text may be announced.",
+        "fix": "Make IDs unique."
+      }
+    },
+    "form-field-multiple-labels": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Formularfeld mit mehreren Beschriftungen",
+        "what": "Ein Feld hat mehrere <label>-Elemente. Hilfsmittel lesen sie uneinheitlich vor.",
+        "fix": "Nur eine Beschriftung pro Feld verwenden."
+      },
+      "en": {
+        "title": "Form field with several labels",
+        "what": "A field has several <label> elements, which assistive technology reads inconsistently.",
+        "fix": "Use one label per field."
+      }
+    },
+    "frame-focusable-content": {
+      "audience": [
+        "keyboard"
+      ],
+      "de": {
+        "title": "Bedienbarer Inhalt im Frame nicht erreichbar",
+        "what": "Ein <iframe> mit bedienbaren Elementen ist mit tabindex=\"-1\" aus der Tab-Reihenfolge genommen.",
+        "fix": "tabindex=\"-1\" vom <iframe> entfernen."
+      },
+      "en": {
+        "title": "Interactive frame content not reachable",
+        "what": "An <iframe> with interactive content is removed from the tab order with tabindex=\"-1\".",
+        "fix": "Remove tabindex=\"-1\" from the <iframe>."
+      }
+    },
+    "frame-title-unique": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Mehrere Frames mit gleichem Titel",
+        "what": "Mehrere <iframe>-Elemente haben denselben Titel und sind nicht unterscheidbar.",
+        "fix": "Jedem Frame einen eindeutigen title geben."
+      },
+      "en": {
+        "title": "Several frames with the same title",
+        "what": "Several <iframe> elements share the same title and cannot be told apart.",
+        "fix": "Give every frame a unique title."
+      }
+    },
+    "frame-title": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Frame ohne Titel",
+        "what": "Ein eingebetteter Inhalt (<iframe>, z. B. Video, Bewertungen, Zahlung) hat keinen Titel.",
+        "fix": "Ein title-Attribut ergänzen, z. B. title=\"Produktvideo\"."
+      },
+      "en": {
+        "title": "Frame without a title",
+        "what": "Embedded content (<iframe>, e.g. video, reviews, payment) has no title.",
+        "fix": "Add a title attribute, e.g. title=\"Product video\"."
+      }
+    },
+    "html-has-lang": {
+      "audience": [
+        "screenreader",
+        "language"
+      ],
+      "de": {
+        "title": "Sprache der Seite nicht angegeben",
+        "what": "Das <html>-Element hat kein lang-Attribut. Screenreader lesen deutschen Text eventuell mit englischer Aussprache.",
+        "fix": "lang setzen, z. B. <html lang=\"de\">."
+      },
+      "en": {
+        "title": "Page language not set",
+        "what": "The <html> element has no lang attribute, so screen readers may read the text with the wrong pronunciation.",
+        "fix": "Set lang, e.g. <html lang=\"de\">."
+      }
+    },
+    "html-lang-valid": {
+      "audience": [
+        "screenreader",
+        "language"
+      ],
+      "de": {
+        "title": "Ungültige Sprachangabe der Seite",
+        "what": "Das lang-Attribut von <html> enthält keinen gültigen Sprachcode.",
+        "fix": "Gültigen Code verwenden, z. B. de, de-AT, en."
+      },
+      "en": {
+        "title": "Invalid page language",
+        "what": "The lang attribute of <html> does not contain a valid language code.",
+        "fix": "Use a valid code such as de, de-AT, en."
+      }
+    },
+    "html-xml-lang-mismatch": {
+      "audience": [
+        "screenreader",
+        "language"
+      ],
+      "de": {
+        "title": "Widersprüchliche Sprachangaben",
+        "what": "lang und xml:lang von <html> nennen verschiedene Sprachen.",
+        "fix": "Beide Attribute auf dieselbe Sprache setzen oder xml:lang entfernen."
+      },
+      "en": {
+        "title": "Conflicting language attributes",
+        "what": "lang and xml:lang on <html> name different languages.",
+        "fix": "Set both to the same language or remove xml:lang."
+      }
+    },
+    "image-alt": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Bild ohne Alternativtext",
+        "what": "Ein Bild hat kein alt-Attribut. Screenreader lesen den Dateinamen vor oder nichts.",
+        "fix": "Ein alt-Attribut ergänzen, das den Inhalt beschreibt; rein dekorative Bilder erhalten alt=\"\"."
+      },
+      "en": {
+        "title": "Image without alternative text",
+        "what": "An image has no alt attribute, so screen readers read the file name or nothing.",
+        "fix": "Add an alt attribute that describes the content; purely decorative images get alt=\"\"."
+      }
+    },
+    "input-button-name": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Eingabe-Schaltfläche ohne Text",
+        "what": "Ein <input type=\"button|submit|reset\"> hat keinen Text.",
+        "fix": "Ein value-Attribut oder aria-label ergänzen."
+      },
+      "en": {
+        "title": "Input button without text",
+        "what": "An <input type=\"button|submit|reset\"> has no text.",
+        "fix": "Add a value attribute or aria-label."
+      }
+    },
+    "input-image-alt": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Bild-Schaltfläche ohne Text",
+        "what": "Ein <input type=\"image\"> hat keinen Alternativtext. Die Funktion ist unklar.",
+        "fix": "Ein alt-Attribut mit der Funktion ergänzen, z. B. alt=\"Suchen\"."
+      },
+      "en": {
+        "title": "Image button without text",
+        "what": "An <input type=\"image\"> has no alternative text, so its function is unclear.",
+        "fix": "Add an alt attribute naming the function, e.g. alt=\"Search\"."
+      }
+    },
+    "label-content-name-mismatch": {
+      "audience": [
+        "voice"
+      ],
+      "de": {
+        "title": "Sichtbarer Text weicht vom Namen ab",
+        "what": "Der unsichtbare Name (aria-label) enthält den sichtbaren Text nicht. Sprachsteuerung findet das Element nicht.",
+        "fix": "aria-label so wählen, dass es mit dem sichtbaren Text beginnt, oder entfernen."
+      },
+      "en": {
+        "title": "Visible text differs from the name",
+        "what": "The hidden name (aria-label) does not contain the visible text, so voice control cannot find the element.",
+        "fix": "Make aria-label start with the visible text, or remove it."
+      }
+    },
+    "label": {
+      "audience": [
+        "screenreader",
+        "voice",
+        "cognitive"
+      ],
+      "de": {
+        "title": "Formularfeld ohne Beschriftung",
+        "what": "Ein Eingabefeld (z. B. Suche, E-Mail, Menge) hat keine Beschriftung. Unklar, was eingegeben werden soll.",
+        "fix": "Ein <label for=\"…\"> mit dem Feld verbinden; ein Platzhalter allein reicht nicht."
+      },
+      "en": {
+        "title": "Form field without a label",
+        "what": "An input field (e.g. search, email, quantity) has no label, so it is unclear what to enter.",
+        "fix": "Connect a <label for=\"…\"> to the field; a placeholder alone is not enough."
+      }
+    },
+    "link-in-text-block": {
+      "audience": [
+        "colorblind",
+        "lowvision"
+      ],
+      "de": {
+        "title": "Link nur durch Farbe erkennbar",
+        "what": "Ein Link im Fließtext unterscheidet sich nur durch die Farbe vom übrigen Text.",
+        "fix": "Links unterstreichen oder auf andere Weise (nicht nur Farbe) hervorheben."
+      },
+      "en": {
+        "title": "Link recognisable only by colour",
+        "what": "A link in running text differs from the surrounding text only by colour.",
+        "fix": "Underline links or mark them in another way than colour alone."
+      }
+    },
+    "link-name": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Link ohne Text",
+        "what": "Ein Link hat keinen erkennbaren Text, oft nur ein Bild oder Symbol (z. B. Logo, soziale Netzwerke).",
+        "fix": "Linktext, alt-Text am Bild oder aria-label ergänzen, z. B. „Instagram“."
+      },
+      "en": {
+        "title": "Link without text",
+        "what": "A link has no recognisable text, often just an image or icon (e.g. logo, social media).",
+        "fix": "Add link text, alt text on the image or aria-label, e.g. “Instagram”."
+      }
+    },
+    "list": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Fehlerhafte Liste",
+        "what": "Eine <ul>- oder <ol>-Liste enthält direkt andere Elemente als <li>.",
+        "fix": "Nur <li> (sowie <script>/<template>) direkt in Listen verwenden."
+      },
+      "en": {
+        "title": "Malformed list",
+        "what": "A <ul> or <ol> list directly contains elements other than <li>.",
+        "fix": "Use only <li> (and <script>/<template>) directly inside lists."
+      }
+    },
+    "listitem": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Listeneintrag ohne Liste",
+        "what": "Ein <li> steht nicht in einer <ul> oder <ol>.",
+        "fix": "Das <li> in eine Liste setzen."
+      },
+      "en": {
+        "title": "List item without a list",
+        "what": "An <li> is not inside a <ul> or <ol>.",
+        "fix": "Place the <li> inside a list."
+      }
+    },
+    "marquee": {
+      "audience": [
+        "motion",
+        "cognitive",
+        "lowvision"
+      ],
+      "de": {
+        "title": "Laufschrift",
+        "what": "Die Seite verwendet das veraltete <marquee>-Element (bewegter Text ohne Pause).",
+        "fix": "<marquee> entfernen oder durch statischen Text ersetzen."
+      },
+      "en": {
+        "title": "Scrolling marquee text",
+        "what": "The page uses the obsolete <marquee> element (moving text without pause).",
+        "fix": "Remove <marquee> or replace it with static text."
+      }
+    },
+    "meta-refresh": {
+      "audience": [
+        "screenreader",
+        "cognitive"
+      ],
+      "de": {
+        "title": "Automatisches Neuladen",
+        "what": "Die Seite lädt sich nach einer Zeit selbst neu oder leitet weiter.",
+        "fix": "meta refresh entfernen; Weiterleitungen serverseitig lösen."
+      },
+      "en": {
+        "title": "Automatic reload",
+        "what": "The page reloads or redirects itself after a delay.",
+        "fix": "Remove meta refresh; redirect on the server instead."
+      }
+    },
+    "meta-viewport": {
+      "audience": [
+        "zoom",
+        "lowvision"
+      ],
+      "de": {
+        "title": "Vergrößern auf dem Handy gesperrt",
+        "what": "Die Seite verhindert das Zoomen mit zwei Fingern (user-scalable=no oder maximum-scale zu klein).",
+        "fix": "user-scalable=no und maximum-scale aus dem viewport-Meta-Tag entfernen."
+      },
+      "en": {
+        "title": "Zoom blocked on mobile",
+        "what": "The page prevents pinch zoom (user-scalable=no or maximum-scale too small).",
+        "fix": "Remove user-scalable=no and maximum-scale from the viewport meta tag."
+      }
+    },
+    "nested-interactive": {
+      "audience": [
+        "screenreader",
+        "keyboard"
+      ],
+      "de": {
+        "title": "Bedienelement in Bedienelement",
+        "what": "Ein Link oder eine Schaltfläche enthält ein weiteres bedienbares Element. Screenreader und Tastatur erreichen das innere nicht.",
+        "fix": "Die Elemente nebeneinander statt ineinander setzen."
+      },
+      "en": {
+        "title": "Control inside a control",
+        "what": "A link or button contains another interactive element, which screen readers and keyboards cannot reach.",
+        "fix": "Place the elements side by side instead of nested."
+      }
+    },
+    "no-autoplay-audio": {
+      "audience": [
+        "screenreader",
+        "cognitive"
+      ],
+      "de": {
+        "title": "Ton startet automatisch",
+        "what": "Audio oder Video mit Ton startet automatisch länger als 3 Sekunden. Es übertönt den Screenreader.",
+        "fix": "Autoplay entfernen oder stumm starten und eine Steuerung anbieten."
+      },
+      "en": {
+        "title": "Sound starts automatically",
+        "what": "Audio or video with sound plays automatically for more than 3 seconds and drowns out the screen reader.",
+        "fix": "Remove autoplay, or start muted and provide controls."
+      }
+    },
+    "object-alt": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Eingebettetes Objekt ohne Text",
+        "what": "Ein <object>-Element hat keinen Alternativtext.",
+        "fix": "Text innerhalb von <object>, aria-label oder title ergänzen."
+      },
+      "en": {
+        "title": "Embedded object without text",
+        "what": "An <object> element has no alternative text.",
+        "fix": "Add text inside <object>, aria-label or title."
+      }
+    },
+    "p-as-heading": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Fett gedruckter Absatz statt Überschrift",
+        "what": "Ein Absatz sieht wie eine Überschrift aus, ist aber keine. Screenreader-Nutzer können nicht per Überschrift springen.",
+        "fix": "Echte Überschriften (<h2>, <h3> …) verwenden."
+      },
+      "en": {
+        "title": "Bold paragraph instead of a heading",
+        "what": "A paragraph looks like a heading but is not one, so screen reader users cannot jump to it.",
+        "fix": "Use real headings (<h2>, <h3> …)."
+      }
+    },
+    "role-img-alt": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Grafik ohne Text (role=img)",
+        "what": "Ein Element mit role=\"img\" hat keinen Alternativtext.",
+        "fix": "aria-label oder aria-labelledby ergänzen."
+      },
+      "en": {
+        "title": "Graphic without text (role=img)",
+        "what": "An element with role=\"img\" has no alternative text.",
+        "fix": "Add aria-label or aria-labelledby."
+      }
+    },
+    "scrollable-region-focusable": {
+      "audience": [
+        "keyboard"
+      ],
+      "de": {
+        "title": "Scrollbereich ohne Tastatur",
+        "what": "Ein Bereich mit eigener Scrollleiste kann mit der Tastatur nicht gescrollt werden.",
+        "fix": "Dem Bereich tabindex=\"0\" und einen Namen geben oder ein bedienbares Element hineinsetzen."
+      },
+      "en": {
+        "title": "Scroll area not usable by keyboard",
+        "what": "An area with its own scroll bar cannot be scrolled with the keyboard.",
+        "fix": "Give the area tabindex=\"0\" and a name, or put a focusable element inside."
+      }
+    },
+    "select-name": {
+      "audience": [
+        "screenreader",
+        "voice"
+      ],
+      "de": {
+        "title": "Auswahlliste ohne Beschriftung",
+        "what": "Eine Auswahlliste (z. B. Größe, Sortierung, Land) hat keine Beschriftung.",
+        "fix": "Ein <label> verbinden oder aria-label setzen."
+      },
+      "en": {
+        "title": "Drop-down without a label",
+        "what": "A drop-down (e.g. size, sorting, country) has no label.",
+        "fix": "Connect a <label> or set aria-label."
+      }
+    },
+    "server-side-image-map": {
+      "audience": [
+        "keyboard",
+        "screenreader"
+      ],
+      "de": {
+        "title": "Serverseitige Bildkarte",
+        "what": "Eine Bildkarte mit ismap ist nur mit der Maus bedienbar.",
+        "fix": "Durch normale Links oder eine clientseitige Bildkarte ersetzen."
+      },
+      "en": {
+        "title": "Server-side image map",
+        "what": "An image map using ismap only works with a mouse.",
+        "fix": "Replace it with normal links or a client-side image map."
+      }
+    },
+    "summary-name": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Aufklappbereich ohne Namen",
+        "what": "Ein <summary> (z. B. bei FAQ oder Filtern) hat keinen Text.",
+        "fix": "Sichtbaren Text in <summary> ergänzen."
+      },
+      "en": {
+        "title": "Disclosure without a name",
+        "what": "A <summary> (e.g. in FAQs or filters) has no text.",
+        "fix": "Add visible text inside <summary>."
+      }
+    },
+    "svg-img-alt": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "SVG-Grafik ohne Text",
+        "what": "Eine SVG-Grafik mit role=\"img\" hat keinen Alternativtext.",
+        "fix": "Ein <title> im SVG oder aria-label ergänzen; dekorative SVGs mit aria-hidden=\"true\" ausblenden."
+      },
+      "en": {
+        "title": "SVG graphic without text",
+        "what": "An SVG graphic with role=\"img\" has no alternative text.",
+        "fix": "Add a <title> inside the SVG or aria-label; hide decorative SVGs with aria-hidden=\"true\"."
+      }
+    },
+    "table-fake-caption": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Tabellenüberschrift als Zelle",
+        "what": "Eine Tabelle nutzt eine Zelle als Überschrift statt <caption>.",
+        "fix": "Den Titel in ein <caption>-Element setzen."
+      },
+      "en": {
+        "title": "Table caption written as a cell",
+        "what": "A table uses a cell as its title instead of <caption>.",
+        "fix": "Put the title into a <caption> element."
+      }
+    },
+    "target-size": {
+      "audience": [
+        "motor"
+      ],
+      "de": {
+        "title": "Klickfläche zu klein (Empfehlung)",
+        "what": "Ein Bedienelement ist kleiner als 24 × 24 Pixel und liegt zu nah an anderen.",
+        "fix": "Klickfläche auf mindestens 24 × 24 Pixel vergrößern oder mehr Abstand lassen."
+      },
+      "en": {
+        "title": "Touch target too small (recommended)",
+        "what": "A control is smaller than 24 × 24 pixels and too close to others.",
+        "fix": "Enlarge the target to at least 24 × 24 pixels or add spacing."
+      }
+    },
+    "td-has-header": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Große Tabelle ohne Kopfzellen",
+        "what": "Zellen einer großen Tabelle (z. B. Größentabelle) sind keinen Kopfzellen zugeordnet.",
+        "fix": "Kopfzellen mit <th> und scope=\"col\"/\"row\" auszeichnen."
+      },
+      "en": {
+        "title": "Large table without header cells",
+        "what": "Cells of a large table (e.g. a size chart) are not associated with header cells.",
+        "fix": "Mark up header cells with <th> and scope=\"col\"/\"row\"."
+      }
+    },
+    "td-headers-attr": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Falsche Zuordnung von Tabellenzellen",
+        "what": "Das headers-Attribut einer Zelle verweist auf Zellen außerhalb der Tabelle.",
+        "fix": "headers nur auf Kopfzellen derselben Tabelle verweisen lassen."
+      },
+      "en": {
+        "title": "Wrong table cell association",
+        "what": "A cell’s headers attribute points to cells outside the table.",
+        "fix": "Let headers only reference header cells of the same table."
+      }
+    },
+    "th-has-data-cells": {
+      "audience": [
+        "screenreader"
+      ],
+      "de": {
+        "title": "Kopfzelle ohne Daten",
+        "what": "Eine Kopfzelle (<th>) beschreibt keine Datenzellen.",
+        "fix": "Leere Kopfzellen entfernen oder die Tabellenstruktur korrigieren."
+      },
+      "en": {
+        "title": "Header cell without data",
+        "what": "A header cell (<th>) does not describe any data cells.",
+        "fix": "Remove empty header cells or fix the table structure."
+      }
+    },
+    "valid-lang": {
+      "audience": [
+        "screenreader",
+        "language"
+      ],
+      "de": {
+        "title": "Ungültige Sprachangabe im Text",
+        "what": "Ein lang-Attribut innerhalb der Seite enthält keinen gültigen Sprachcode.",
+        "fix": "Gültigen Code verwenden, z. B. lang=\"en\"."
+      },
+      "en": {
+        "title": "Invalid language in content",
+        "what": "A lang attribute inside the page does not contain a valid language code.",
+        "fix": "Use a valid code, e.g. lang=\"en\"."
+      }
+    },
+    "video-caption": {
+      "audience": [
+        "deaf"
+      ],
+      "de": {
+        "title": "Video ohne Untertitel",
+        "what": "Ein Video mit Ton hat keine Untertitel.",
+        "fix": "Untertitel als <track kind=\"captions\"> ergänzen oder ein Video mit eingebrannten Untertiteln verwenden."
+      },
+      "en": {
+        "title": "Video without captions",
+        "what": "A video with sound has no captions.",
+        "fix": "Add captions as <track kind=\"captions\"> or use a video with burned-in captions."
+      }
+    },
+    "check-autoplay-media": {
+      "audience": [
+        "screenreader",
+        "cognitive",
+        "motion"
+      ],
+      "de": {
+        "title": "Video oder Audio startet ohne Pause-Möglichkeit",
+        "what": "Ein Video oder Audio startet automatisch, läuft länger als 5 Sekunden und hat keine Steuerung zum Anhalten.",
+        "fix": "Autoplay entfernen oder eine sichtbare Pause-Schaltfläche anbieten."
+      },
+      "en": {
+        "title": "Video or audio starts without a pause option",
+        "what": "A video or audio starts automatically, runs longer than 5 seconds and has no control to stop it.",
+        "fix": "Remove autoplay or provide a visible pause button."
+      }
+    },
+    "check-autoplay-motion": {
+      "audience": [
+        "motion",
+        "cognitive",
+        "screenreader"
+      ],
+      "de": {
+        "title": "Bewegung ohne Pause-Möglichkeit",
+        "what": "Ein Karussell, eine Laufschrift oder eine Animation bewegt sich länger als 5 Sekunden von selbst und lässt sich nicht anhalten.",
+        "fix": "Eine sichtbare Pause-Schaltfläche ergänzen oder die automatische Bewegung abschalten."
+      },
+      "en": {
+        "title": "Motion without a pause option",
+        "what": "A carousel, ticker or animation moves on its own for more than 5 seconds and cannot be paused.",
+        "fix": "Add a visible pause button or turn off the automatic movement."
+      }
+    },
+    "check-focus-order": {
+      "audience": [
+        "keyboard",
+        "screenreader"
+      ],
+      "de": {
+        "title": "Unlogische Tab-Reihenfolge",
+        "what": "Die Tab-Taste springt in einer Reihenfolge, die nicht zum sichtbaren Aufbau passt (oft durch tabindex größer als 0).",
+        "fix": "tabindex-Werte größer als 0 entfernen und die Reihenfolge im HTML an die sichtbare Reihenfolge anpassen."
+      },
+      "en": {
+        "title": "Illogical tab order",
+        "what": "The Tab key moves in an order that does not match the visual layout (often caused by tabindex greater than 0).",
+        "fix": "Remove tabindex values greater than 0 and align the HTML order with the visual order."
+      }
+    },
+    "check-focus-visible": {
+      "audience": [
+        "keyboard"
+      ],
+      "de": {
+        "title": "Fokus nicht sichtbar",
+        "what": "Beim Bedienen mit der Tab-Taste ist nicht zu sehen, welches Element gerade ausgewählt ist.",
+        "fix": "Einen deutlichen Fokusrahmen per :focus-visible gestalten; outline: none nicht ohne Ersatz verwenden."
+      },
+      "en": {
+        "title": "Focus not visible",
+        "what": "When using the Tab key, you cannot see which element is currently selected.",
+        "fix": "Style a clear focus outline with :focus-visible; never use outline: none without a replacement."
+      }
+    },
+    "check-keyboard-trap": {
+      "audience": [
+        "keyboard"
+      ],
+      "de": {
+        "title": "Tastaturfalle",
+        "what": "Der Fokus bleibt in einem Bereich gefangen; weder Tab noch Escape führen heraus. Die Seite ist ohne Maus nicht weiter bedienbar.",
+        "fix": "Den Fokus nur in geöffneten Dialogen halten und Escape zum Schließen anbieten; sonst Tab normal weiterlaufen lassen."
+      },
+      "en": {
+        "title": "Keyboard trap",
+        "what": "Focus gets stuck in an area; neither Tab nor Escape gets out. The page cannot be used further without a mouse.",
+        "fix": "Only hold focus inside open dialogs and let Escape close them; otherwise let Tab move on normally."
+      }
+    },
+    "check-keyboard-unreachable": {
+      "audience": [
+        "keyboard"
+      ],
+      "de": {
+        "title": "Bedienelement nicht mit der Tastatur erreichbar",
+        "what": "Ein Element reagiert auf Mausklicks, ist aber mit der Tab-Taste nicht erreichbar.",
+        "fix": "Ein echtes <button> oder <a href> verwenden statt <div> oder <span> mit Klick-Ereignis."
+      },
+      "en": {
+        "title": "Control not reachable by keyboard",
+        "what": "An element reacts to mouse clicks but cannot be reached with the Tab key.",
+        "fix": "Use a real <button> or <a href> instead of a <div> or <span> with a click handler."
+      }
+    },
+    "check-lang-mismatch": {
+      "audience": [
+        "screenreader",
+        "language"
+      ],
+      "de": {
+        "title": "Falsche Sprachangabe",
+        "what": "Die im lang-Attribut angegebene Sprache passt nicht zur Sprache des Textes. Screenreader sprechen den Text falsch aus.",
+        "fix": "lang auf die tatsächliche Sprache der Seite setzen (z. B. lang=\"de\")."
+      },
+      "en": {
+        "title": "Wrong language attribute",
+        "what": "The language in the lang attribute does not match the language of the text, so screen readers mispronounce it.",
+        "fix": "Set lang to the actual language of the page (e.g. lang=\"de\")."
+      }
+    },
+    "check-reflow-320": {
+      "audience": [
+        "zoom",
+        "lowvision"
+      ],
+      "de": {
+        "title": "Inhalt passt nicht auf schmale Bildschirme",
+        "what": "Bei 320 Pixel Breite (entspricht 400 % Zoom) muss seitlich gescrollt werden oder Inhalt wird abgeschnitten.",
+        "fix": "Feste Breiten durch flexible ersetzen (max-width: 100 %, Umbruch erlauben)."
+      },
+      "en": {
+        "title": "Content does not fit narrow screens",
+        "what": "At 320 pixels width (equal to 400% zoom) you have to scroll sideways or content is cut off.",
+        "fix": "Replace fixed widths with flexible ones (max-width: 100%, allow wrapping)."
+      }
+    },
+    "check-skip-link": {
+      "audience": [
+        "keyboard",
+        "screenreader"
+      ],
+      "de": {
+        "title": "Sprunglink fehlt oder funktioniert nicht",
+        "what": "Es gibt keinen funktionierenden Link „Zum Inhalt springen“. Tastaturnutzer müssen auf jeder Seite durch das ganze Menü.",
+        "fix": "Als erstes bedienbares Element einen Sprunglink zum <main>-Bereich einbauen, der beim Fokussieren sichtbar wird."
+      },
+      "en": {
+        "title": "Skip link missing or not working",
+        "what": "There is no working “Skip to content” link, so keyboard users must go through the whole menu on every page.",
+        "fix": "Add a skip link to the <main> area as the first focusable element, visible on focus."
+      }
+    },
+    "check-target-size": {
+      "audience": [
+        "motor"
+      ],
+      "de": {
+        "title": "Klickfläche zu klein (Empfehlung)",
+        "what": "Auf dem Handy ist ein Bedienelement kleiner als 24 × 24 Pixel und liegt zu nah an anderen.",
+        "fix": "Klickfläche vergrößern (Innenabstand) oder mehr Abstand zu Nachbarn lassen."
+      },
+      "en": {
+        "title": "Touch target too small (recommended)",
+        "what": "On mobile, a control is smaller than 24 × 24 pixels and too close to others.",
+        "fix": "Enlarge the target (padding) or leave more space to neighbours."
+      }
+    },
+    "check-text-resize-200": {
+      "audience": [
+        "zoom",
+        "lowvision"
+      ],
+      "de": {
+        "title": "Text bei 200 % Zoom abgeschnitten oder überlappend",
+        "what": "Bei 200 % Zoom wird Text abgeschnitten oder überdeckt anderen Inhalt.",
+        "fix": "Feste Höhen und overflow: hidden bei Textbereichen vermeiden; Schriftgrößen in rem angeben."
+      },
+      "en": {
+        "title": "Text cut off or overlapping at 200% zoom",
+        "what": "At 200% zoom, text is cut off or covers other content.",
+        "fix": "Avoid fixed heights and overflow: hidden on text areas; use rem for font sizes."
+      }
+    }
+  }
+}

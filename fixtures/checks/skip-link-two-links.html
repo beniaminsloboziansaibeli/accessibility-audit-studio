@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Like Storefront: "Skip to navigation" comes first, "Skip to content" second. Both are fine (2.4.1). -->
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  nav a { display: inline-block; padding: 12px; }
+  .skip-link:not(:focus) { position: absolute; left: -9999px; }
+</style><title>Two skip links</title></head><body>
+<a class="skip-link" href="#site-navigation">Skip to navigation</a>
+<a class="skip-link" href="#content">Skip to content</a>
+<header><a href="/" class="logo">Test Shop</a>
+<nav id="site-navigation"><a href="/shop/">Shop</a><a href="/cart/">Cart</a><a href="/my-account/">My account</a></nav></header>
+<div id="content" tabindex="-1"><main id="main"><h1>Shop</h1>
+<p><a href="/product/hoodie/">Hoodie</a></p></main></div></body></html>

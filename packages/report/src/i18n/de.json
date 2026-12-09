@@ -1,0 +1,216 @@
+{
+  "_review": "DE: needs native review",
+  "locale": "de-DE",
+  "reportType": {
+    "schnellcheck": "Schnellcheck",
+    "abschluss": "Abschlussbericht",
+    "monitoring": "Monitoring-Bericht"
+  },
+  "impact": {
+    "critical": "kritisch",
+    "serious": "schwerwiegend",
+    "moderate": "mittel",
+    "minor": "gering"
+  },
+  "template": {
+    "home": "Startseite",
+    "collection": "Kategorie",
+    "product": "Produkt",
+    "cart": "Warenkorb",
+    "checkout": "Checkout",
+    "search": "Suche",
+    "account": "Kundenkonto",
+    "cms": "Inhaltsseite",
+    "blog": "Blog",
+    "other": "Sonstige"
+  },
+  "device": {
+    "desktop": "Desktop",
+    "mobile": "Mobil"
+  },
+  "status": {
+    "open": "offen",
+    "fixed": "behoben",
+    "third-party": "Drittanbieter",
+    "wontfix": "nicht behoben (Entscheidung)",
+    "new": "neu"
+  },
+  "cover": {
+    "title": "Prüfbericht Barrierefreiheit",
+    "shop": "Shop",
+    "url": "Adresse",
+    "date": "Datum",
+    "type": "Art des Berichts",
+    "standard": "Prüfgrundlage",
+    "standardValue": "WCAG 2.1 Level AA (EN 301 549 V3.2.1, Kapitel 9); WCAG 2.2 als Empfehlung",
+    "tools": "Werkzeuge",
+    "pages": "Geprüfte Seiten",
+    "devices": "Geräte",
+    "by": "Erstellt von BFSG Studio"
+  },
+  "toc": {
+    "title": "Inhalt",
+    "page": "Seite"
+  },
+  "summary": {
+    "title": "Zusammenfassung",
+    "found": "Wir haben {types|Art|Arten} von Barrieren an {places|Stelle|Stellen} auf {pages|geprüften Seite|geprüften Seiten} gefunden.",
+    "foundNone": "Auf {pages|geprüften Seite|geprüften Seiten} wurden keine Barrieren gefunden.",
+    "high": "{high|dieser Stellen hat|dieser Stellen haben} eine hohe Auswirkung (kritisch oder schwerwiegend), {path} davon auf dem Kaufweg (Startseite bis Warenkorb).",
+    "fixed": "Seit dem Erst-Scan wurden {fixed} von {baseline} gefundenen Stellen behoben.",
+    "fixedAll": "Die identifizierten Barrieren wurden behoben ({fixed} von {baseline} Stellen).",
+    "notFixedYet": "Dieser Bericht beschreibt den aktuellen Zustand; Reparaturen sind noch nicht enthalten.",
+    "remaining": "Noch offen: {open|Stelle|Stellen}; neu seit dem Erst-Scan: {new|Stelle|Stellen}.",
+    "remainingNoCompare": "Die wichtigsten Probleme und was zu tun ist, stehen im Abschnitt „Die 10 wichtigsten Probleme“.",
+    "manual": "Zusätzlich wurden {total|Prüfpunkt|Prüfpunkte} einzeln geprüft: {pass} bestanden, {fail} nicht bestanden, {na} nicht anwendbar.",
+    "manualNone": "Eine manuelle Prüfung ist nicht Teil dieses Berichts; automatische Tests finden nur einen Teil der Barrieren."
+  },
+  "traffic": {
+    "title": "Ampel für den Kaufweg",
+    "intro": "So gut kommen Menschen mit Einschränkungen Schritt für Schritt durch den Einkauf.",
+    "label": {
+      "red": "Rot",
+      "yellow": "Gelb",
+      "green": "Grün",
+      "grey": "Nicht geprüft"
+    },
+    "red": "{places|Stelle|Stellen}, davon {high} mit hoher Auswirkung. Häufigstes Problem: {rule}.",
+    "yellow": "{places|Stelle|Stellen} mit mittlerer oder geringer Auswirkung oder Empfehlungen. Häufigstes Problem: {rule}.",
+    "green": "Bei der Prüfung wurden hier keine Barrieren gefunden.",
+    "noPage": "Für diesen Schritt gab es keine Seite im Prüfumfang.",
+    "checkoutPlatform": "Der Checkout wird von {platform} bereitgestellt; es wurde keine Testbestellung ausgelöst.",
+    "checkoutGeneric": "Dafür wäre eine Testbestellung nötig, die nicht ausgelöst wurde.",
+    "legend": "Rot: mindestens eine Barriere mit hoher Auswirkung (kritisch oder schwerwiegend). Gelb: nur mittlere oder geringe Auswirkung oder Empfehlungen aus WCAG 2.2. Grün: keine Barriere gefunden; das ersetzt keine vollständige Prüfung.",
+    "caption": "Ampel je Schritt des Kaufwegs"
+  },
+  "top": {
+    "title": "Die 10 wichtigsten Probleme",
+    "intro": "Sortiert nach Auswirkung und Häufigkeit. Ergebnisse der automatischen Tests; die manuelle Prüfung folgt im nächsten Abschnitt.",
+    "none": "Es wurden keine automatisch erkennbaren Barrieren gefunden.",
+    "what": "Was ist das?",
+    "who": "Wen betrifft es?",
+    "where": "Wo?",
+    "criterion": "WCAG-Kriterium",
+    "todo": "Was ist zu tun?",
+    "impact": "Auswirkung",
+    "places": "{places|Stelle|Stellen} auf {pages|Seite|Seiten} ({templates}), {devices}",
+    "purchasePath": "auf dem Kaufweg",
+    "recommended": "Empfehlung (WCAG 2.2)",
+    "screenshotAlt": "Bildschirmfoto: {title} auf {url}, das betroffene Element ist rot umrandet.",
+    "noScreenshot": "Kein Bildschirmfoto verfügbar (z. B. Element in einem eingebetteten Frame oder nicht sichtbar).",
+    "example": "Beispiel",
+    "more": "{n|weiteres Problem steht|weitere Probleme stehen} in der vollständigen Liste."
+  },
+  "manual": {
+    "title": "Manuelle Prüfung",
+    "intro": "Diese Prüfpunkte gehen über die automatischen Regeln hinaus (Bedienung mit Tastatur, Sichtprüfung, Inhalte). Wer sie mit welchen Hilfsmitteln geprüft hat, steht unten. Sie sind getrennt von den automatischen Tests aufgeführt.",
+    "none": "Für diesen Bericht wurde keine manuelle Prüfung durchgeführt.",
+    "counts": "{total|Prüfpunkt|Prüfpunkte}: {pass} bestanden, {fail} nicht bestanden, {na} nicht anwendbar.",
+    "failures": "Nicht bestandene Prüfpunkte",
+    "noFailures": "Alle anwendbaren Prüfpunkte wurden bestanden.",
+    "all": "Alle Prüfpunkte",
+    "caption": "Ergebnisse der manuellen Prüfung",
+    "colCriterion": "Kriterium",
+    "colPage": "Seitentyp",
+    "colResult": "Ergebnis",
+    "colNote": "Anmerkung",
+    "result": {
+      "pass": "bestanden",
+      "fail": "nicht bestanden",
+      "na": "nicht anwendbar"
+    },
+    "wholeShop": "ganzer Shop",
+    "tester": "Geprüft von {tester} am {date}."
+  },
+  "method": {
+    "title": "Methode und Grenzen",
+    "automatic": "Automatische Prüfung mit axe-core {axe} und eigenen Tests (Tastatur, Fokus, Zoom 200 %, Breite 320 Pixel, Sprache, Sprunglink, Autoplay, Klickflächen) im Browser Chromium {chromium}.",
+    "devices": "Geräte: Desktop (1366 × 768 Pixel) und Mobil (Pixel 7, simuliert).",
+    "pages": "Geprüft: {n|Seite|Seiten}, ausgewählt nach Seitentyp: {list}.",
+    "scanDate": "Datum des Scans: {date}.",
+    "cookie": "Cookie-Banner: {banner}.",
+    "cookieRejected": "abgelehnt bzw. geschlossen ({how}); geprüft wurde vorher und nachher",
+    "cookieNone": "kein Cookie-Banner gefunden",
+    "screenReader": "Screenreader: {sr}.",
+    "screenReaderNone": "Es wurde kein Test mit einem Screenreader durchgeführt.",
+    "manual": "Manuelle Prüfung: {n|Prüfpunkt|Prüfpunkte}, siehe Abschnitt „Manuelle Prüfung“.",
+    "manualNone": "Es wurde keine manuelle Prüfung durchgeführt.",
+    "incomplete": "{n|automatisches Ergebnis|automatische Ergebnisse} nicht eindeutig; für die manuelle Prüfung vorgemerkt.",
+    "limitsTitle": "Was nicht geprüft wurde",
+    "limitCheckout": "Der Checkout und die Zahlung (keine Testbestellung).",
+    "limitThirdParty": "Inhalte von Drittanbietern (z. B. Zahlungsanbieter, Bewertungen, Chat) nur so weit, wie sie auf den Seiten erscheinen; Barrieren darin kann nur der Anbieter beheben.",
+    "limitAutomatic": "Automatische Tests finden nur einen Teil der möglichen Barrieren. Verständlichkeit von Texten oder die Qualität von Alternativtexten beurteilt nur ein Mensch.",
+    "limitScope": "Nur die aufgeführten Seiten; andere Seiten desselben Typs können abweichen. PDF-Dokumente und E-Mails wurden nicht geprüft.",
+    "robots": "Mit Ihrer schriftlichen Zustimmung wurden diese Seiten trotz Sperre in robots.txt aufgerufen:",
+    "legalTitle": "Hinweis",
+    "legal": "Dieser Bericht ist eine technische Prüfung nach WCAG 2.1 Level AA (EN 301 549). Er ist keine Rechtsberatung und keine rechtliche Bewertung. Für rechtliche Fragen wenden Sie sich bitte an eine Anwältin oder einen Anwalt."
+  },
+  "full": {
+    "title": "Vollständige Liste nach Seitentyp",
+    "intro": "Jede Zeile ist eine Stelle mit einer Barriere. Die ID bleibt bei späteren Scans gleich.",
+    "caption": "Barrieren auf Seiten vom Typ {template}",
+    "pagesOfType": "Seiten: {urls}",
+    "colId": "ID",
+    "colCriterion": "Kriterium",
+    "colImpact": "Auswirkung",
+    "colElement": "Element",
+    "colStatus": "Status",
+    "none": "Keine Barrieren auf diesem Seitentyp gefunden."
+  },
+  "compare": {
+    "title": "Vorher / Nachher",
+    "intro": "Vergleich des Scans „{before}“ ({beforeDate}) mit dem Scan „{after}“ ({afterDate}).",
+    "caption": "Anzahl der Stellen nach Auswirkung",
+    "colImpact": "Auswirkung",
+    "colBefore": "Vorher",
+    "colAfter": "Nachher",
+    "total": "Gesamt",
+    "fixed": "Behoben ({n})",
+    "new": "Neu ({n})",
+    "open": "Weiterhin offen ({n})",
+    "empty": "keine",
+    "before": "Vorher",
+    "afterNote": "Im Nachher-Scan wurde an dieser Stelle keine Barriere mehr gefunden.",
+    "examples": "Wichtigste behobene Stellen",
+    "openGrouped": "{title}: {n|Stelle|Stellen}",
+    "openNote": "Die einzelnen Stellen mit ID stehen in der vollständigen Liste."
+  },
+  "recommendations": {
+    "title": "Empfehlungen",
+    "thirdPartyTitle": "Drittanbieter-Apps",
+    "thirdParty": "{n|Stelle liegt|Stellen liegen} in eingebetteten Inhalten von Drittanbietern. Bitte den Anbieter kontaktieren oder eine barrierearme Alternative prüfen.",
+    "thirdPartyNone": "Keine der gefundenen Stellen wurde einem Drittanbieter zugeordnet.",
+    "contentTitle": "Inhalte ergänzen",
+    "altText": "{n|Bild braucht|Bilder brauchen} einen Alternativtext. Das können Sie oder Ihr Team direkt im Shop-Backend ergänzen.",
+    "linkText": "{n|Link oder Schaltfläche braucht|Links oder Schaltflächen brauchen} einen erkennbaren Text.",
+    "contentNone": "Keine fehlenden Inhalte gefunden, die Sie selbst ergänzen müssten.",
+    "teamTitle": "5 Regeln für neue Produkte und Inhalte",
+    "rule1": "Jedes Produktbild bekommt einen Alternativtext, der das Produkt beschreibt (Farbe, Ansicht), nicht den Dateinamen.",
+    "rule2": "Überschriften in Beschreibungen mit der Überschriften-Funktion des Editors setzen, nicht nur fett.",
+    "rule3": "Linktexte sagen, wohin sie führen („Größentabelle ansehen“), nie nur „hier klicken“.",
+    "rule4": "Text auf Bildern oder Bannern nur mit ausreichendem Kontrast; wichtige Informationen auch als normalen Text.",
+    "rule5": "Videos mit Ton bekommen Untertitel und starten nicht automatisch mit Ton."
+  },
+  "mini": {
+    "title": "Kurzbericht Barrierefreiheit",
+    "intro": "Automatischer Kurztest von {pages|Seite|Seiten} am {date}. Ein vollständiger Bericht prüft mehr Seiten und zusätzlich von Hand.",
+    "top": "Die 5 wichtigsten Probleme"
+  },
+  "footer": {
+    "page": "Seite {page} von {total}"
+  },
+  "manualRule": {
+    "what": "Bei der manuellen Prüfung nicht bestanden.",
+    "fix": "Siehe Anmerkung der Prüferin bzw. des Prüfers und WCAG {sc}."
+  },
+  "unknownRule": {
+    "title": "Automatischer Test „{rule}“",
+    "what": "Der automatische Test „{rule}“ hat eine Barriere gefunden.",
+    "fix": "Siehe Beschreibung des WCAG-Kriteriums {sc}."
+  },
+  "recipe": {
+    "label": "Lösungsvorlage aus unserer Sammlung",
+    "short": "Lösungsvorlage",
+    "theme": "für das Theme {theme}"
+  }
+}

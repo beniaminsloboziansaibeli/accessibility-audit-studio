@@ -1,0 +1,30 @@
+{
+  "name": "@bfsg/cli",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The a11y command line tool (T05)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "@bfsg/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "bin": {
+    "a11y": "./dist/index.js"
+  },
+  "dependencies": {
+    "@bfsg/core": "workspace:*",
+    "@bfsg/discover": "workspace:*",
+    "@bfsg/manual": "workspace:*",
+    "@bfsg/report": "workspace:*",
+    "@bfsg/scanner": "workspace:*",
+    "commander": "^15.1.0"
+  }
+}

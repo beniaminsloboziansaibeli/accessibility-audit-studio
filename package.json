@@ -1,0 +1,36 @@
+{
+  "name": "accessibility-audit-studio",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Accessibility audit tooling for EU online shops (WCAG 2.1 AA / EN 301 549)",
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "a11y": "tsx --conditions=@bfsg/source packages/cli/src/index.ts",
+    "build": "pnpm -r run build",
+    "demo:shop": "tsx --conditions=@bfsg/source examples/demo-shop/server.ts",
+    "fixes:index": "tsx --conditions=@bfsg/source packages/cli/src/index.ts fixes index",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

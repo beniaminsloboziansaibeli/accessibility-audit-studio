@@ -1,0 +1,19 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  button, .btn { min-width: 44px; min-height: 44px; padding: 8px 16px; font: inherit; }
+  nav a { display: inline-block; padding: 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style><title>Dialog</title></head><body><main>
+<h1>Newsletter</h1>
+<div id="dialog" role="dialog" aria-modal="true" aria-label="Newsletter"><button id="a">Anmelden</button> <button id="b">Schließen</button></div>
+<p><a href="#impressum">Impressum</a></p>
+</main>
+<script>
+  // A modal dialog may keep focus inside, as long as Escape closes it.
+  const d = document.getElementById('dialog'), a = document.getElementById('a'), b = document.getElementById('b');
+  for (const el of [a, b]) el.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab') { e.preventDefault(); (el === a ? b : a).focus(); }
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') d.remove(); });
+</script></body></html>

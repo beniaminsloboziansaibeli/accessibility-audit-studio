@@ -1,0 +1,33 @@
+<!doctype html>
+<!--
+  Minimal reproduction of a real Dawn page (/pages/lookbook): icon SVGs whose <use> and <path>
+  children are never closed (valid for browsers, which close them at </svg>), a menu drawer,
+  and the cart notification form in the header group. Hand-written; not a copy of the theme.
+-->
+<html lang="en">
+<head><meta charset="utf-8"><title>Lookbook</title><script>window.Shopify = window.Shopify || {}; Shopify.theme = {"name":"Dawn"};</script></head>
+<body class="gradient">
+<a class="skip-to-content-link" href="#MainContent">Skip to content</a>
+<div id="shopify-section-header" class="shopify-section section-header">
+<svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+  <symbol id="icon-close" viewBox="0 0 18 17"><path d="M1 1l16 15M17 1L1 16"></symbol>
+</svg>
+<sticky-header class="header-wrapper"><header class="header">
+<header-drawer><details id="Details-menu-drawer-container"><summary aria-label="Menu"><span><svg class="icon icon-hamburger" viewBox="0 0 18 16"><path d="M1 1h16M1 8h16M1 15h16"></svg></span></summary>
+<div id="menu-drawer" class="menu-drawer"><nav><ul class="list-menu"><li><a href="/collections/all">Catalog</a></li></ul></nav>
+<button class="menu-drawer__close-button" type="button"><svg class="icon icon-close"><use href="#icon-close"></svg></button></div>
+</details></header-drawer>
+<nav class="header__inline-menu"><ul class="list-menu"><li><a href="/collections/all">Catalog</a></li><li><a href="/pages/lookbook">Lookbook</a></li></ul></nav>
+<a href="/cart" id="cart-icon-bubble">Cart</a>
+</header></sticky-header>
+<cart-notification><div class="cart-notification-wrapper"><div id="cart-notification" role="dialog" aria-label="Item added to your cart">
+<button type="button" class="cart-notification__close" aria-label="Close"><svg class="icon icon-close"><use href="#icon-close"></svg></button>
+<form action="/cart" method="post" id="cart-notification-form"><button name="checkout">Check out</button></form>
+</div></div></cart-notification>
+</div>
+<main id="MainContent" class="content-for-layout" role="main" tabindex="-1">
+<section class="collage"><h2>Lookbook</h2><p>Photos of our bags and shoes.</p>
+<modal-opener><button type="button" class="deferred-media__poster" aria-label="Play video"><svg class="icon icon-play" viewBox="0 0 10 14"><path d="M1 1l8 6-8 6z"></svg></button></modal-opener></section>
+</main>
+<footer class="footer"><a href="/policies/privacy-policy">Privacy</a> <a href="/pages/contact">Contact</a></footer>
+</body></html>

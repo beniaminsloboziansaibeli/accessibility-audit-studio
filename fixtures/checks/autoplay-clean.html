@@ -1,0 +1,28 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  button, .btn { min-width: 44px; min-height: 44px; padding: 8px 16px; font: inherit; }
+  nav a { display: inline-block; padding: 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style><style>
+  .slideshow, .slider { position: relative; overflow: hidden; width: 280px; }
+  .slides { display: flex; transition: none; }
+  .slides > div { flex: 0 0 280px; height: 80px; background: #ddd; }
+</style><title>Autoplay</title></head><body><main>
+<h1>Start</h1>
+<div class="slideshow"><div class="slides"><div>Sale</div><div>Neu</div><div>Bestseller</div></div><button class="slideshow__pause" aria-label="Diashow anhalten">❚❚</button></div>
+<div class="slider" id="manual"><div class="slides"><div>Bild 1</div><div>Bild 2</div></div></div>
+<video controls autoplay muted width="280" height="160"></video>
+<!-- A product slider whose cards play a one-off reveal animation (class change, slide-up, fade-in). -->
+<div class="slider" id="reveal-slider"><div class="slides"><div class="card scroll-trigger--offscreen" style="opacity:0;transform:translateY(20px)">Karte 1</div><div class="card scroll-trigger--offscreen" style="opacity:0;transform:translateY(20px)">Karte 2</div></div></div>
+<script>
+  setTimeout(() => document.querySelectorAll("#reveal-slider .card").forEach((c) => {
+    c.classList.remove("scroll-trigger--offscreen"); c.classList.add("animate--slide-in"); c.style.opacity = "1"; c.style.transform = "none"; }), 1200);
+</script>
+</main><script>
+  // Moves to the next slide every second (the check watches for longer than that).
+  const track = document.querySelector(".slides"); let i = 0, paused = false;
+  setInterval(() => { if (paused) return; i = (i + 1) % 3; track.style.transform = "translateX(" + (-280 * i) + "px)"; }, 1000);
+  const btn = document.querySelector(".slideshow__pause");
+  if (btn) btn.addEventListener("click", () => { paused = !paused; });
+</script></body></html>

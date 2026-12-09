@@ -1,0 +1,216 @@
+{
+  "_review": "",
+  "locale": "en-GB",
+  "reportType": {
+    "schnellcheck": "Quick check",
+    "abschluss": "Final report",
+    "monitoring": "Monitoring report"
+  },
+  "impact": {
+    "critical": "critical",
+    "serious": "serious",
+    "moderate": "moderate",
+    "minor": "minor"
+  },
+  "template": {
+    "home": "Home page",
+    "collection": "Category",
+    "product": "Product",
+    "cart": "Cart",
+    "checkout": "Checkout",
+    "search": "Search",
+    "account": "Customer account",
+    "cms": "Content page",
+    "blog": "Blog",
+    "other": "Other"
+  },
+  "device": {
+    "desktop": "desktop",
+    "mobile": "mobile"
+  },
+  "status": {
+    "open": "open",
+    "fixed": "fixed",
+    "third-party": "third party",
+    "wontfix": "not fixed (decision)",
+    "new": "new"
+  },
+  "cover": {
+    "title": "Accessibility audit report",
+    "shop": "Shop",
+    "url": "Address",
+    "date": "Date",
+    "type": "Report type",
+    "standard": "Standard",
+    "standardValue": "WCAG 2.1 Level AA (EN 301 549 V3.2.1, clause 9); WCAG 2.2 as a recommendation",
+    "tools": "Tools",
+    "pages": "Pages tested",
+    "devices": "Devices",
+    "by": "Prepared by BFSG Studio"
+  },
+  "toc": {
+    "title": "Contents",
+    "page": "Page"
+  },
+  "summary": {
+    "title": "Summary",
+    "found": "We found {types|kind|kinds} of barriers in {places|place|places} on {pages|tested page|tested pages}.",
+    "foundNone": "No barriers were found on {pages|tested page|tested pages}.",
+    "high": "{high|of these places has|of these places have} a high impact (critical or serious); {path} of them are on the purchase path (home page to cart).",
+    "fixed": "Since the first scan, {fixed} of {baseline} places found have been fixed.",
+    "fixedAll": "The identified barriers have been fixed ({fixed} of {baseline} places).",
+    "notFixedYet": "This report describes the current state; no fixes are included yet.",
+    "remaining": "Still open: {open|place|places}; new since the first scan: {new|place|places}.",
+    "remainingNoCompare": "The most important issues and what to do are listed in the section “Top 10 issues”.",
+    "manual": "In addition, {total|checkpoint was|checkpoints were} checked individually: {pass} passed, {fail} failed, {na} not applicable.",
+    "manualNone": "A manual check is not part of this report; automated tests find only part of all barriers."
+  },
+  "traffic": {
+    "title": "Traffic light for the purchase path",
+    "intro": "How well people with disabilities get through the purchase, step by step.",
+    "label": {
+      "red": "Red",
+      "yellow": "Yellow",
+      "green": "Green",
+      "grey": "Not tested"
+    },
+    "red": "{places|place|places}, {high} of them with high impact. Most common issue: {rule}.",
+    "yellow": "{places|place|places} with moderate or minor impact or recommendations. Most common issue: {rule}.",
+    "green": "No barriers were found here during the test.",
+    "noPage": "There was no page for this step in the scope of the test.",
+    "checkoutPlatform": "The checkout is provided by {platform}; no test order was placed.",
+    "checkoutGeneric": "This would require a test order, which was not placed.",
+    "legend": "Red: at least one barrier with high impact (critical or serious). Yellow: only moderate or minor impact, or WCAG 2.2 recommendations. Green: no barrier found; this does not replace a full audit.",
+    "caption": "Traffic light per step of the purchase path"
+  },
+  "top": {
+    "title": "Top 10 issues",
+    "intro": "Sorted by impact and frequency. Results of the automated tests; the manual check follows in the next section.",
+    "none": "No barriers detectable by automated tests were found.",
+    "what": "What is it?",
+    "who": "Who is affected?",
+    "where": "Where?",
+    "criterion": "WCAG criterion",
+    "todo": "What needs to be done?",
+    "impact": "Impact",
+    "places": "{places|place|places} on {pages|page|pages} ({templates}), {devices}",
+    "purchasePath": "on the purchase path",
+    "recommended": "Recommendation (WCAG 2.2)",
+    "screenshotAlt": "Screenshot: {title} on {url}; the affected element is outlined in red.",
+    "noScreenshot": "No screenshot available (e.g. the element is inside an embedded frame or not visible).",
+    "example": "Example",
+    "more": "{n|further issue is|further issues are} listed in the full list."
+  },
+  "manual": {
+    "title": "Manual check",
+    "intro": "These checkpoints go beyond the automated rules (keyboard use, visual inspection, content). Who checked them, and with which tools, is stated below. They are listed separately from the automated tests.",
+    "none": "No manual check was carried out for this report.",
+    "counts": "{total|checkpoint|checkpoints}: {pass} passed, {fail} failed, {na} not applicable.",
+    "failures": "Failed checkpoints",
+    "noFailures": "All applicable checkpoints passed.",
+    "all": "All checkpoints",
+    "caption": "Results of the manual check",
+    "colCriterion": "Criterion",
+    "colPage": "Page type",
+    "colResult": "Result",
+    "colNote": "Note",
+    "result": {
+      "pass": "passed",
+      "fail": "failed",
+      "na": "not applicable"
+    },
+    "wholeShop": "whole shop",
+    "tester": "Tested by {tester} on {date}."
+  },
+  "method": {
+    "title": "Method and limitations",
+    "automatic": "Automated testing with axe-core {axe} and our own tests (keyboard, focus, 200% zoom, 320 pixel width, language, skip link, autoplay, touch targets) in the Chromium browser {chromium}.",
+    "devices": "Devices: desktop (1366 × 768 pixels) and mobile (Pixel 7, emulated).",
+    "pages": "Tested: {n|page|pages}, selected by page type: {list}.",
+    "scanDate": "Scan date: {date}.",
+    "cookie": "Cookie banner: {banner}.",
+    "cookieRejected": "rejected or closed ({how}); tested before and after",
+    "cookieNone": "no cookie banner found",
+    "screenReader": "Screen reader: {sr}.",
+    "screenReaderNone": "No screen reader test was carried out.",
+    "manual": "Manual check: {n|checkpoint|checkpoints}, see section “Manual check”.",
+    "manualNone": "No manual check was carried out.",
+    "incomplete": "{n|automated result was|automated results were} inconclusive and flagged for the manual check.",
+    "limitsTitle": "What was not tested",
+    "limitCheckout": "The checkout and payment (no test order).",
+    "limitThirdParty": "Third-party content (e.g. payment providers, reviews, chat) only as far as it appears on the pages; only the provider can fix barriers inside it.",
+    "limitAutomatic": "Automated tests find only part of all possible barriers. Only a person can judge how understandable texts are or how good alternative texts are.",
+    "limitScope": "Only the pages listed; other pages of the same type may differ. PDF documents and emails were not tested.",
+    "robots": "With your written consent, these pages were accessed although robots.txt disallows them:",
+    "legalTitle": "Note",
+    "legal": "This report is a technical audit against WCAG 2.1 Level AA (EN 301 549). It is not legal advice and not a legal assessment. For legal questions, please consult a lawyer."
+  },
+  "full": {
+    "title": "Full list by page type",
+    "intro": "Each row is one place with a barrier. The ID stays the same in later scans.",
+    "caption": "Barriers on pages of type {template}",
+    "pagesOfType": "Pages: {urls}",
+    "colId": "ID",
+    "colCriterion": "Criterion",
+    "colImpact": "Impact",
+    "colElement": "Element",
+    "colStatus": "Status",
+    "none": "No barriers found on this page type."
+  },
+  "compare": {
+    "title": "Before / after",
+    "intro": "Comparison of the scan “{before}” ({beforeDate}) with the scan “{after}” ({afterDate}).",
+    "caption": "Number of places by impact",
+    "colImpact": "Impact",
+    "colBefore": "Before",
+    "colAfter": "After",
+    "total": "Total",
+    "fixed": "Fixed ({n})",
+    "new": "New ({n})",
+    "open": "Still open ({n})",
+    "empty": "none",
+    "before": "Before",
+    "afterNote": "The after scan found no barrier at this place any more.",
+    "examples": "Most important fixed places",
+    "openGrouped": "{title}: {n|place|places}",
+    "openNote": "The individual places with their IDs are in the full list."
+  },
+  "recommendations": {
+    "title": "Recommendations",
+    "thirdPartyTitle": "Third-party apps",
+    "thirdParty": "{n|place is|places are} inside embedded third-party content. Please contact the provider or consider a more accessible alternative.",
+    "thirdPartyNone": "None of the places found was attributed to a third party.",
+    "contentTitle": "Content to add",
+    "altText": "{n|image needs|images need} an alternative text. You or your team can add it directly in the shop admin.",
+    "linkText": "{n|link or button needs|links or buttons need} a recognisable text.",
+    "contentNone": "No missing content found that you would need to add yourself.",
+    "teamTitle": "5 rules for new products and content",
+    "rule1": "Every product image gets an alternative text that describes the product (colour, view), not the file name.",
+    "rule2": "Set headings in descriptions with the editor’s heading function, not just bold text.",
+    "rule3": "Link texts say where they lead (“View size chart”), never just “click here”.",
+    "rule4": "Text on images or banners only with sufficient contrast; important information also as normal text.",
+    "rule5": "Videos with sound get captions and do not start automatically with sound."
+  },
+  "mini": {
+    "title": "Accessibility quick summary",
+    "intro": "Automated quick test of {pages|page|pages} on {date}. A full report covers more pages and includes a manual check.",
+    "top": "Top 5 issues"
+  },
+  "footer": {
+    "page": "Page {page} of {total}"
+  },
+  "manualRule": {
+    "what": "Failed in the manual check.",
+    "fix": "See the tester’s note and WCAG {sc}."
+  },
+  "unknownRule": {
+    "title": "Automated test “{rule}”",
+    "what": "The automated test “{rule}” found a barrier.",
+    "fix": "See the description of WCAG criterion {sc}."
+  },
+  "recipe": {
+    "label": "Fix recipe from our library",
+    "short": "Fix recipe",
+    "theme": "for the {theme} theme"
+  }
+}

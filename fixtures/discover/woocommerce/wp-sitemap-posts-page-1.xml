@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{origin}}/</loc></url>
+  <url><loc>{{origin}}/shop/</loc></url>
+  <url><loc>{{origin}}/cart/</loc></url>
+  <url><loc>{{origin}}/checkout/</loc></url>
+  <url><loc>{{origin}}/my-account/</loc></url>
+  <url><loc>{{origin}}/impressum/</loc></url>
+  <url><loc>{{origin}}/datenschutz/</loc></url>
+</urlset>

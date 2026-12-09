@@ -1,0 +1,24 @@
+{
+  "name": "@bfsg/checks",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Custom checks: keyboard, focus, reflow, lang, skip link, autoplay (T04)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "@bfsg/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@bfsg/core": "workspace:*",
+    "franc-min": "^6.2.0",
+    "playwright": "^1.65.1"
+  }
+}

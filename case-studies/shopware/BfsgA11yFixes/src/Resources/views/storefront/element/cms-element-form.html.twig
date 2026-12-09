@@ -1,0 +1,13 @@
+{% sw_extends '@Storefront/storefront/element/cms-element-form.html.twig' %}
+
+{# SW-05 · WCAG 1.3.1 · The contact form title ("Kontaktformular") looks like a heading but was a
+   <div>, so screen reader users could not find it in the list of headings. Same look, now <h2>. #}
+{% block element_form_contact_form_title %}
+    <h2 class="card-title mb-4 h6">
+        {% if element.config.title.value %}
+            {{ element.config.title.value }}
+        {% else %}
+            {{ 'contact.headline'|trans }}
+        {% endif %}
+    </h2>
+{% endblock %}

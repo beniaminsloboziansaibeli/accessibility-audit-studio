@@ -1,0 +1,155 @@
+/*
+Theme Name: Storefront Child (BFSG Studio fixes)
+Template: storefront
+Description: Accessibility fixes for Storefront (WCAG 2.1 AA / EN 301 549). One block per issue ID; see ../ISSUES.md.
+Version: 0.1.0
+License: GPL-3.0-or-later
+Text Domain: storefront-child
+*/
+
+/* WOO-01 · WCAG 1.4.3 · Header cart count ("0 items") was #333 at opacity .5 (about 3.0:1). */
+.site-header-cart .cart-contents .count {
+  opacity: 1;
+}
+
+/* WOO-02 · WCAG 1.4.3 · Regular price next to a sale price: #6d6d6d at opacity .65 (about 2.6:1).
+   Full opacity gives 5.3:1; the line-through still marks it as the old price. */
+.price del,
+.price del .woocommerce-Price-amount {
+  opacity: 1;
+}
+
+/* WOO-03 · WCAG 1.4.3 · On variable products the add-to-cart button is drawn at opacity .5
+   (about 2.4:1) until size/colour are chosen. It is still a working button (it explains what
+   is missing when pressed), so its text must stay readable. Shown as an outline button instead.
+   Storefront sets `opacity: .5 !important` on every .disabled button, hence !important here. */
+form.cart .single_add_to_cart_button.disabled,
+form.cart .single_add_to_cart_button.disabled:hover {
+  opacity: 1 !important;
+  background-color: #fff;
+  color: #333;
+  border: 2px dashed #333;
+}
+
+/* WOO-04 · WCAG 1.4.1 · Links inside paragraphs (posts, pages, comments) were shown by colour
+   only (#7f54b3 next to #6d6d6d text, 1.9:1 between them). Underlined like the rest of the web. */
+.entry-content p a:not(.button),
+.comment-content a,
+.woocommerce-product-details__short-description a {
+  text-decoration: underline;
+}
+
+/* WOO-05 · WCAG 2.4.7 / 2.5.8 · In the mobile footer bar the closed search panel sits behind the
+   bar (bottom: -2em) but stays focusable and tappable: Tab lands on an invisible field, and the
+   field overlaps the bar's buttons. Hidden until the "Search" button opens it. */
+.storefront-handheld-footer-bar ul li.search:not(.active) .site-search {
+  visibility: hidden;
+}
+
+/* WOO-06 · WCAG 2.5.8 (2.2, recommended) · Latest posts/comments widgets and the post date were
+   18 px high and stacked tightly. 3 px padding above and below gives at least 24 px. */
+.widget li a,
+.wp-block-latest-posts__post-title,
+.wp-block-latest-comments__comment-author,
+.wp-block-latest-comments__comment-link,
+.posted-on a {
+  display: inline-block;
+  padding-block: 3px;
+}
+
+/* WOO-07 · WCAG 2.4.7 / 2.4.3 · Without assigned menus Storefront prints the page menu twice
+   (primary + handheld). On desktop the second copy sits in a 0 px high box: Tab visits 6
+   invisible links. On phones the closed menu (max-height: 0) keeps its links focusable too.
+   Hidden boxes are taken out of the Tab order; the open phone menu is unchanged. */
+@media (min-width: 768px) {
+  .main-navigation > div.menu + div.menu,
+  .main-navigation .handheld-navigation {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .main-navigation:not(.toggled) > div.menu,
+  .main-navigation:not(.toggled) .handheld-navigation {
+    visibility: hidden;
+  }
+}
+
+/* WOO-08 · WCAG 2.4.7 · The search submit button is visually hidden (1 × 1 px) but stays in the
+   Tab order, so its focus is invisible. It is shown while focused. */
+.site-search .widget_product_search form button[type='submit']:focus,
+.storefront-handheld-footer-bar .widget_product_search form button[type='submit']:focus {
+  clip: auto;
+  clip-path: none;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 10;
+  padding: 0.6em 1em;
+  background-color: #333;
+  color: #fff;
+}
+
+/* WOO-09 · WCAG 2.4.7 / 1.4.13 · The mini cart panel only opened on hover: with the keyboard,
+   Tab went into its links (remove, view cart, checkout) while it stayed off-screen. It now also
+   opens while focus is inside, and Escape closes it (js/a11y.js). */
+.site-header-cart:focus-within .widget_shopping_cart {
+  left: 0;
+  display: block;
+}
+.site-header-cart.bfsg-dismissed .widget_shopping_cart {
+  left: -999em !important;
+}
+
+/* WOO-10 · the "Sort" button next to the sorting select (woocommerce/loop/orderby.php). */
+.woocommerce-ordering .bfsg-orderby-submit {
+  margin-left: 0.5em;
+  padding: 0.6em 1em;
+}
+
+/* WOO-11 · WCAG 1.4.11 · Text fields (search, login, quantity) were #f2f2f2 boxes on white
+   without a border (1.1:1), so their edges were not visible. The "+" quantity button in the
+   cart was #6d6d6d at opacity .6 (about 2.4:1). */
+input[type='text'],
+input[type='search'],
+input[type='email'],
+input[type='password'],
+input[type='number'],
+input[type='tel'],
+input[type='url'],
+textarea {
+  border: 1px solid #767676;
+}
+.wc-block-components-quantity-selector
+  .wc-block-components-quantity-selector__button:not(:disabled) {
+  opacity: 1;
+}
+
+/* WOO-13 · WCAG 2.4.11 (2.2, recommended) · On phones the fixed footer bar (account, search,
+   cart) covered elements that received focus near the bottom of the screen. The browser now
+   keeps focused elements above it. */
+@media (max-width: 767px) {
+  html {
+    scroll-padding-bottom: 5em;
+  }
+}
+
+/* WOO-14 · WCAG 1.4.13 / 2.4.7 · The previous/next product tabs at the screen edges slide in on
+   hover as 500 px panels over the page, and Escape did not close them. With the keyboard they
+   stayed almost off-screen while focused. They now also slide in on focus, and Escape closes them
+   until the pointer leaves (js/a11y.js). */
+.storefront-product-pagination a[rel='prev']:focus {
+  left: 0;
+}
+.storefront-product-pagination a[rel='next']:focus {
+  right: 0;
+}
+.storefront-product-pagination a[rel='prev'].bfsg-dismissed {
+  left: -455px !important;
+}
+.storefront-product-pagination a[rel='next'].bfsg-dismissed {
+  right: -455px !important;
+}

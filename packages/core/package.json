@@ -1,0 +1,22 @@
+{
+  "name": "@bfsg/core",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared types, data model (SQLite), WCAG to EN 301 549 mapping, utilities",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "@bfsg/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && cp -R src/db/migrations dist/db/"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  }
+}

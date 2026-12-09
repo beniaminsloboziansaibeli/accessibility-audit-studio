@@ -1,0 +1,19 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  button, .btn { min-width: 44px; min-height: 44px; padding: 8px 16px; font: inherit; }
+  nav a { display: inline-block; padding: 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style><title>Erreichbar</title></head><body><main>
+<h1>Produkt</h1>
+<div class="btn" role="button" tabindex="0" onclick="void 0">In den Warenkorb</div>
+<a href="/wishlist" class="btn">Merken</a>
+<button class="btn">Teilen</button>
+<div role="tablist"><button role="tab" class="btn" aria-selected="true">Details</button><button role="tab" class="btn" tabindex="-1">Versand</button></div>
+<fieldset><legend>Größe</legend>
+  <label><input type="radio" name="size" checked> S</label> <label><input type="radio" name="size"> M</label>
+</fieldset>
+<button class="btn" disabled>Ausverkauft</button>
+<!-- Like a Shopware cart line: the image link is taken out of the Tab order, the name link with the same target is reachable. -->
+<div class="line-item"><a href="/produkt/hemd" tabindex="-1" class="line-item-img-link"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="60" height="60" alt=""></a> <a href="/produkt/hemd" class="btn">Leinenhemd</a></div>
+</main></body></html>

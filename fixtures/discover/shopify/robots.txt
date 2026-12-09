@@ -1,0 +1,10 @@
+# Shopify-like robots.txt
+User-agent: *
+Disallow: /admin
+Disallow: /cart
+Disallow: /checkouts/
+Disallow: /account
+Disallow: /search
+Disallow: /collections/*sort_by*
+
+Sitemap: {{origin}}/sitemap.xml

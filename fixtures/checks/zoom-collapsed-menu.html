@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Like Storefront: below 768px the menu collapses to max-height: 0 + overflow: hidden behind a
+     "Menu" button. The links are still laid out (over the page title) but are not shown. -->
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  .menu { display: flex; gap: 16px; list-style: none; margin: 0; padding: 0; }
+  .menu a { display: inline-block; padding: 12px; }
+  .toggle { display: none; min-height: 44px; }
+  @media (max-width: 767px) {
+    .toggle { display: inline-block; }
+    .menu { display: block; max-height: 0; overflow: hidden; }
+    header { height: 60px; }
+  }
+</style><title>Collapsed menu</title></head><body>
+<header><button class="toggle" aria-expanded="false">Menu</button>
+<nav><ul class="menu"><li><a href="/shop/">Shop</a></li><li><a href="/cart/">Cart</a></li><li><a href="/checkout/">Checkout</a></li><li><a href="/my-account/">My account</a></li></ul></nav></header>
+<main><h1>Shop</h1><p>Showing all 18 results</p></main></body></html>

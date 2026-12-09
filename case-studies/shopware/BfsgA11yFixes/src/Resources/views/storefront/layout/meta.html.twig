@@ -1,0 +1,16 @@
+{% sw_extends '@Storefront/storefront/layout/meta.html.twig' %}
+
+{# SW-03 · WCAG 2.4.2 Page Titled · Shopping-experience layouts opened directly
+   (/page/cms/{id}, e.g. the contact form and shipping page linked from the footer) have no SEO
+   data, so <title> was empty. Falls back to the layout name and the shop name. The layout name
+   is set in the admin (Shopping Experiences): the shop should give these layouts names that
+   describe the page ("Kontakt", "Versand und Zahlung"), or link the footer to categories. #}
+{% block layout_head_title_inner %}
+    {%- if metaTitle is not empty -%}
+        {{- parent() -}}
+    {%- elseif page.cmsPage is defined and page.cmsPage.translated.name is not empty -%}
+        {{- page.cmsPage.translated.name ~ ' | ' ~ config('core.basicInformation.shopName') -}}
+    {%- else -%}
+        {{- config('core.basicInformation.shopName') -}}
+    {%- endif -%}
+{% endblock %}

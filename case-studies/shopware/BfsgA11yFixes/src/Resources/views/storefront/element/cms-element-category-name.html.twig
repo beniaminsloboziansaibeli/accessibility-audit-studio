@@ -1,0 +1,14 @@
+{% sw_extends '@Storefront/storefront/element/cms-element-category-name.html.twig' %}
+
+{# SW-04 · WCAG 1.3.1 / 2.4.6 · On the demo category pages the category name element rendered
+   an empty <h1>, so the page had no usable main heading. Falls back to the category name. #}
+{% block element_category_name_inner %}
+    {% set configuredName = element.data.content|striptags|trim %}
+    {% if not config.content.isStatic and configuredName is empty and page.category is defined and page.category %}
+        <h1 class="cms-element-category-name-headline">
+            {{ page.category.translated.name }}
+        </h1>
+    {% else %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

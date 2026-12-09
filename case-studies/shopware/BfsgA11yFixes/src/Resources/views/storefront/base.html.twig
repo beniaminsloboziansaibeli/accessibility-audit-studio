@@ -1,0 +1,7 @@
+{% sw_extends '@Storefront/storefront/base.html.twig' %}
+
+{# Loads the behaviour fixes SW-07 and SW-08 (Resources/public/a11y.js). #}
+{% block base_body_script %}
+    {{ parent() }}
+    <script src="{{ asset('bundles/bfsga11yfixes/a11y.js', 'asset') }}" defer></script>
+{% endblock %}

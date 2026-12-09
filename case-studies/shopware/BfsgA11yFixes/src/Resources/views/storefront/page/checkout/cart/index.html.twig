@@ -1,0 +1,21 @@
+{% sw_extends '@Storefront/storefront/page/checkout/cart/index.html.twig' %}
+
+{# SW-06 · WCAG 4.1.2 · The checkmark submit button took its name from the text field next to it
+   (aria-labelledby), which is empty until something is typed: the button had no name. #}
+{% block page_checkout_cart_add_product_submit %}
+    <button class="btn btn-outline-secondary add-product-button"
+            type="submit"
+            aria-label="{{ 'bfsgA11y.addProduct'|trans|striptags }}"
+            id="addProductButton">
+        {% sw_icon 'checkmark' %}
+    </button>
+{% endblock %}
+
+{% block page_checkout_cart_add_promotion_submit %}
+    <button class="btn btn-outline-secondary checkout-aside-add-promotion-button"
+            type="submit"
+            aria-label="{{ 'bfsgA11y.addPromotion'|trans|striptags }}"
+            id="addPromotion">
+        {% sw_icon 'checkmark' %}
+    </button>
+{% endblock %}

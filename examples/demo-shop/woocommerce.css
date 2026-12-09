@@ -1,0 +1,55 @@
+/*
+ * Synthetic stylesheet for the demo shop (not WooCommerce's real CSS).
+ * It contains deliberate accessibility bugs, marked BUG below, so a scan has something to find.
+ * woocommerce.fixed.css is the same file with the bugs fixed (DEMO_FIXED=1 pnpm demo:shop).
+ */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #333;
+  background: #fff;
+}
+header,
+main,
+footer {
+  padding: 1rem 2rem;
+}
+a {
+  color: #96588a;
+}
+.menu {
+  display: flex;
+  gap: 0.25rem;
+  list-style: none;
+  padding: 0;
+}
+/* BUG: tiny menu links, below the 24 x 24 px target size. */
+.menu a {
+  font-size: 11px;
+  line-height: 12px;
+}
+/* BUG: removes the focus indicator. */
+a:focus,
+button:focus {
+  outline: none;
+}
+/* BUG: light grey footer text, about 2.3:1 on white. */
+.site-footer,
+.site-footer a {
+  color: #aaa;
+}
+button,
+.button {
+  background: #96588a;
+  color: #fff;
+  border: 0;
+  padding: 0.5rem 1rem;
+}
+.screen-reader-text:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}

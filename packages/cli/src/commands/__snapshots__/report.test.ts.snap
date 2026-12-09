@@ -1,0 +1,54 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`a11y report (T06) > writes DE + EN HTML and PDF for create -> discover -> scan -> manual on the fixture shop 1`] = `
+"h1: Prüfbericht Barrierefreiheit: 127.0.0.1
+h2: Inhalt
+h2: Zusammenfassung
+  - Wir haben 5 Arten von Barrieren an 63 Stellen auf 6 geprüften Seiten gefunden.
+  - 6 dieser Stellen haben eine hohe Auswirkung (kritisch oder schwerwiegend), 5 davon auf dem Kaufweg (Startseite bis Warenkorb).
+  - Seit dem Erst-Scan wurden 0 von 62 gefundenen Stellen behoben.
+  - Noch offen: 62 Stellen; neu seit dem Erst-Scan: 0 Stellen.
+  - Zusätzlich wurden 2 Prüfpunkte einzeln geprüft: 1 bestanden, 1 nicht bestanden, 0 nicht anwendbar.
+h2: Ampel für den Kaufweg
+  * Startseite: Rot. 12 Stellen, davon 1 mit hoher Auswirkung. Häufigstes Problem: Zu wenig Kontrast.
+  * Kategorie: Gelb. 9 Stellen mit mittlerer oder geringer Auswirkung oder Empfehlungen. Häufigstes Problem: Klickfläche zu klein (Empfehlung).
+  * Produkt: Rot. 18 Stellen, davon 4 mit hoher Auswirkung. Häufigstes Problem: Formularfeld ohne Beschriftung.
+  * Warenkorb: Gelb. 7 Stellen mit mittlerer oder geringer Auswirkung oder Empfehlungen. Häufigstes Problem: Klickfläche zu klein (Empfehlung).
+  * Checkout: Nicht geprüft. Der Checkout wird von Shopify bereitgestellt; es wurde keine Testbestellung ausgelöst.
+  * Kundenkonto: Gelb. 9 Stellen mit mittlerer oder geringer Auswirkung oder Empfehlungen. Häufigstes Problem: Klickfläche zu klein (Empfehlung).
+h2: Die 10 wichtigsten Probleme
+h3: 1. Formularfeld ohne Beschriftung
+h3: 2. Auswahlliste ohne Beschriftung
+h3: 3. Zu wenig Kontrast
+h3: 4. Klickfläche zu klein (Empfehlung)
+h2: Manuelle Prüfung
+h3: Nicht bestandene Prüfpunkte
+h4: 2.1.1 Tastatur
+h3: Alle Prüfpunkte
+  [table: 2 rows]
+h2: Methode und Grenzen
+h3: Was nicht geprüft wurde
+h3: Hinweis
+h2: Vollständige Liste nach Seitentyp
+h3: Startseite
+  [table: 12 rows]
+h3: Kategorie
+  [table: 9 rows]
+h3: Produkt
+  [table: 17 rows]
+h3: Warenkorb
+  [table: 7 rows]
+h3: Suche
+  [table: 8 rows]
+h3: Kundenkonto
+  [table: 9 rows]
+h2: Vorher / Nachher
+  [table: 5 rows]
+h3: Behoben (0)
+h3: Neu (0)
+h3: Weiterhin offen (62)
+h2: Empfehlungen
+h3: Drittanbieter-Apps
+h3: Inhalte ergänzen
+h3: 5 Regeln für neue Produkte und Inhalte"
+`;

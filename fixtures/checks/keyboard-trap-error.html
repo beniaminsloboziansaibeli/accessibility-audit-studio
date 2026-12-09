@@ -1,0 +1,18 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  button, .btn { min-width: 44px; min-height: 44px; padding: 8px 16px; font: inherit; }
+  nav a { display: inline-block; padding: 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style><title>Falle</title></head><body><main>
+<h1>Newsletter</h1>
+<div id="newsletter"><button id="a">Anmelden</button> <button id="b">Später</button></div>
+<p><a href="#impressum">Impressum</a></p>
+</main>
+<script>
+  // Known error: Tab inside #newsletter always jumps back to the other button; Escape does nothing.
+  const a = document.getElementById('a'), b = document.getElementById('b');
+  for (const el of [a, b]) el.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab') { e.preventDefault(); (el === a ? b : a).focus(); }
+  });
+</script></body></html>

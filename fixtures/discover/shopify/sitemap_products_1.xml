@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{origin}}/products/simple-tee</loc></url>
+  <url><loc>{{origin}}/products/missing</loc></url>
+  <url><loc>{{origin}}/products/linen-shirt</loc></url>
+  <url><loc>{{origin}}/products/linen-shirt?utm_source=feed&amp;variant=12</loc></url>
+  <url><loc>https://other-shop.example/products/foreign</loc></url>
+</urlset>

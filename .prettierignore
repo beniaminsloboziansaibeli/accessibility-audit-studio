@@ -1,0 +1,11 @@
+# Business documents are written by hand; do not reformat them.
+*.md
+pnpm-lock.yaml
+dist/
+data/
+clients/
+coverage/
+# Test data: kept byte-for-byte as written.
+fixtures/
+# Shopify Dawn theme: kept as Shopify ships it, so fix diffs stay small.
+case-studies/dawn/theme/

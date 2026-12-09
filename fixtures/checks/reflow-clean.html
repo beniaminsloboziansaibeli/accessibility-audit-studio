@@ -1,0 +1,27 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 16px; }
+  button, .btn { min-width: 44px; min-height: 44px; padding: 8px 16px; font: inherit; }
+  nav a { display: inline-block; padding: 12px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style><style>
+  .ann { overflow: hidden; min-height: 40px; } .ann-track { display: flex; transform: translateX(-100%); } .ann-track > div { flex: 0 0 100%; }
+  .badge-tab { position: fixed; bottom: 16px; right: 16px; width: 230px; display: flex; gap: 8px; background: #fff; border: 1px solid #ccc; }
+  @media (max-width: 400px) { .badge-tab { right: -180px; } }
+  .promo { max-width: 600px; background: #eee; }
+  .title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px; }
+  .table-wrap { overflow-x: auto; }
+  .table-wrap table { width: 700px; }
+  .drawer { position: fixed; top: 0; right: 0; width: 300px; transform: translateX(100%); visibility: hidden; }
+  .carousel { overflow: hidden; } .track { display: flex; width: 300%; } .track > div { width: 33.33%; }
+</style><title>Reflow</title></head><body><main>
+<div class="ann" ><div class="ann-track"><div aria-hidden="true">Kostenloser Versand ab 50 € in Deutschland und Österreich</div><div>30 Tage Rückgabe</div></div></div>
+<h1>Angebot</h1>
+<div class="promo">Sommerschlussverkauf: alles reduziert</div>
+<p class="title">Sehr langer Produktname, der mit Auslassungspunkten gekürzt wird</p>
+<div class="table-wrap"><table><tr><th>Größe</th><td>S</td><td>M</td><td>L</td></tr></table></div>
+<div class="carousel"><div class="track"><div><img alt="Bild 1" width="100" height="50"></div><div aria-hidden="true">Folie 2</div><div aria-hidden="true">Folie 3</div></div></div>
+<div class="drawer"><a href="/cart">Warenkorb</a></div>
+<!-- Fixed badge that slides in on hover, partly outside the viewport by design (like the hCaptcha badge). -->
+<div class="badge-tab"><span>Logo</span><span>Protected by Captcha · <a href="/privacy">Privacy</a></span></div>
+</main></body></html>

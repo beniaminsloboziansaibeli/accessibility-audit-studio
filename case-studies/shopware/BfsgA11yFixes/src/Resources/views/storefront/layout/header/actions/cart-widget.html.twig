@@ -1,0 +1,30 @@
+{% sw_extends '@Storefront/storefront/layout/header/actions/cart-widget.html.twig' %}
+
+{# SW-02 · WCAG 2.5.3 Label in Name · On phones the cart button only shows the item count
+   (e.g. "1"), but its name came from "Warenkorb enthält eine Position …" (the number written
+   as a word), so the visible label was not part of the name. The name now starts with the
+   visible number. Same markup as the core template otherwise. #}
+{% block layout_header_actions_cart_widget %}
+    {% set lineItemCount = page.cart.lineItems|length %}
+    <span class="header-cart-icon">
+        {% sw_icon 'bag' %}
+    </span>
+    {% if lineItemCount > 0 %}
+        <span class="badge bg-primary header-cart-badge">{{ lineItemCount }}</span>
+    {% endif %}
+    <span class="header-cart-total d-none d-sm-inline-block ms-sm-2">
+        {{ page.cart.price.positionPrice|currency }}
+    </span>
+
+    {# Live updates of the cart will be shown by the offcanvas #}
+    <span
+        class="visually-hidden"
+        id="cart-widget-aria-label"
+    >
+        {% if lineItemCount > 0 %}{{ lineItemCount }} – {% endif %}
+        {{ 'checkout.cartScreenReaderUpdate'|trans({
+                '%count%': lineItemCount,
+                '%total%': page.cart.price.positionPrice|currency,
+            })|sw_sanitize }}
+    </span>
+{% endblock %}

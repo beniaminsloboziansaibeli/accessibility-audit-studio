@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Shopware cookie bar</title>
+  </head>
+  <body>
+    <main><h1>Start</h1></main>
+    <!-- Shopware 6.7 storefront cookie bar (shortened). -->
+    <div class="cookie-permission-container" role="region" aria-label="Cookie-Voreinstellungen">
+      Diese Website verwendet Cookies.
+      <span class="cookie-permission-button js-cookie-permission-button">
+        <button type="submit" class="btn btn-primary">Nur technisch notwendige</button>
+      </span>
+      <span class="js-cookie-configuration-button"><button type="submit">Konfigurieren</button></span>
+      <span class="js-cookie-accept-all-button"><button type="submit">Alle akzeptieren</button></span>
+    </div>
+    <script>
+      document.querySelector('.js-cookie-permission-button button').addEventListener('click', () => {
+        document.querySelector('.cookie-permission-container').remove();
+        document.body.dataset.consent = 'necessary';
+      });
+      document.querySelector('.js-cookie-accept-all-button button').addEventListener('click', () => {
+        document.querySelector('.cookie-permission-container').remove();
+        document.body.dataset.consent = 'all';
+      });
+    </script>
+  </body>
+</html>
